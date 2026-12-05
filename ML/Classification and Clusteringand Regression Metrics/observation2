@@ -1,0 +1,3 @@
+With fewer training samples (50 and 100), the model may produce lower or less stable accuracy.
+As the training samples increase to 500 and all available samples, the model generally learns better patterns and accuracy may improve.
+Machine Learning requires sufficient labelled data; around 1,000+ labelled examples per class is a useful rough guideline, although actual requirements depend on the problem and model.

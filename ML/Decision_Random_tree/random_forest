@@ -1,0 +1,287 @@
+
+# ==========================================
+# WEEK 2 - DAY 2
+# TASK 2: RANDOM FOREST CLASSIFICATION
+# DATASET: WINE DATASET
+# ==========================================
+
+
+# STEP 1: IMPORT LIBRARIES
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+from sklearn.datasets import load_wine
+
+from sklearn.model_selection import train_test_split
+
+from sklearn.tree import DecisionTreeClassifier
+
+from sklearn.ensemble import RandomForestClassifier
+
+from sklearn.metrics import accuracy_score
+
+
+# ==========================================
+# STEP 2: LOAD WINE DATASET
+# ==========================================
+
+wine = load_wine()
+
+X = wine.data
+y = wine.target
+
+print("Dataset Shape:", X.shape)
+
+print("Features:", wine.feature_names)
+
+print("Classes:", wine.target_names)
+
+
+# ==========================================
+# STEP 3: SPLIT TRAINING AND TESTING DATA
+# ==========================================
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+
+print("\nTraining Data:", X_train.shape)
+
+print("Testing Data:", X_test.shape)
+
+
+# ==========================================
+# STEP 4: TRAIN SINGLE DECISION TREE
+# ==========================================
+
+tree = DecisionTreeClassifier(
+    criterion="gini",
+    random_state=42
+)
+
+tree.fit(X_train, y_train)
+
+tree_pred = tree.predict(X_test)
+
+tree_accuracy = accuracy_score(
+    y_test,
+    tree_pred
+)
+
+print("\nSingle Tree Test Accuracy:", tree_accuracy)
+
+
+# ==========================================
+# STEP 5: TRAIN RANDOM FOREST
+# n_estimators = 200
+# ==========================================
+
+forest = RandomForestClassifier(
+    n_estimators=200,
+    oob_score=True,
+    bootstrap=True,
+    random_state=42
+)
+
+forest.fit(X_train, y_train)
+
+forest_pred = forest.predict(X_test)
+
+forest_accuracy = accuracy_score(
+    y_test,
+    forest_pred
+)
+
+# Get OOB Score
+oob_score = forest.oob_score_
+
+
+# ==========================================
+# STEP 6: PRINT ACCURACY AND OOB SCORE
+# ==========================================
+
+print("\nRandom Forest Test Accuracy:", forest_accuracy)
+
+print("OOB Score:", oob_score)
+
+
+# ==========================================
+# STEP 7: COMPARE SINGLE TREE AND RANDOM FOREST
+# ==========================================
+
+comparison = pd.DataFrame({
+    "Model": [
+        "Single Decision Tree",
+        "Random Forest"
+    ],
+
+    "Test Accuracy": [
+        tree_accuracy,
+        forest_accuracy
+    ]
+})
+
+print("\nMODEL COMPARISON:")
+
+print(comparison.to_string(index=False))
+
+print("\nAccuracy Improvement:")
+
+print(
+    round(
+        (forest_accuracy - tree_accuracy) * 100,
+        2
+    ),
+    "%"
+)
+
+
+# ==========================================
+# STEP 8: TEST DIFFERENT N_ESTIMATORS
+# ==========================================
+
+estimators = [10, 50, 100, 300]
+
+accuracy_values = []
+
+for n in estimators:
+
+    model = RandomForestClassifier(
+        n_estimators=n,
+        random_state=42,
+        bootstrap=True
+    )
+
+    model.fit(X_train, y_train)
+
+    predictions = model.predict(X_test)
+
+    accuracy = accuracy_score(
+        y_test,
+        predictions
+    )
+
+    accuracy_values.append(accuracy)
+
+    print(
+        f"Trees: {n} | Accuracy: {accuracy:.4f}"
+    )
+
+
+# ==========================================
+# STEP 9: PLOT ACCURACY
+# ==========================================
+
+plt.figure(figsize=(9, 5))
+
+plt.plot(
+    estimators,
+    accuracy_values,
+    marker="o",
+    color="blue",
+    linewidth=2
+)
+
+plt.xlabel("Number of Trees (n_estimators)")
+
+plt.ylabel("Test Accuracy")
+
+plt.title("Random Forest Accuracy vs Number of Trees")
+
+plt.xticks(estimators)
+
+plt.grid(True)
+
+plt.savefig(
+    "random_forest_accuracy.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+
+# ==========================================
+# STEP 10: FEATURE IMPORTANCE
+# ==========================================
+
+importance = forest.feature_importances_
+
+feature_table = pd.DataFrame({
+
+    "Feature": wine.feature_names,
+
+    "Importance": importance
+
+})
+
+feature_table = feature_table.sort_values(
+    by="Importance",
+    ascending=False
+)
+
+print("\nFEATURE IMPORTANCE:")
+
+print(feature_table.to_string(index=False))
+
+
+# ==========================================
+# STEP 11: PLOT FEATURE IMPORTANCE
+# ==========================================
+
+plt.figure(figsize=(10, 7))
+
+plt.barh(
+    feature_table["Feature"],
+    feature_table["Importance"],
+    color="orange"
+)
+
+plt.xlabel("Feature Importance")
+
+plt.ylabel("Features")
+
+plt.title("Random Forest Feature Importance")
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+plt.savefig(
+    "random_forest_feature_importance.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+
+# ==========================================
+# STEP 12: SAVE FEATURE IMPORTANCE TABLE
+# ==========================================
+
+feature_table.to_csv(
+    "random_forest_feature_importance.csv",
+    index=False
+)
+
+
+# ==========================================
+# PROGRAM COMPLETED
+# ==========================================
+
+print("\nAll Random Forest Tasks Completed!")
+
+print("\nGenerated Files:")
+
+print("1. random_forest_accuracy.png")
+
+print("2. random_forest_feature_importance.png")
+
+print("3. random_forest_feature_importance.csv")

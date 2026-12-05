@@ -1,0 +1,21 @@
+
+{"ticket": "I was charged twice", "expected": "Billing"}
+{"ticket": "My invoice has not arrived", "expected": "Billing"}
+{"ticket": "I need a refund for my payment", "expected": "Billing"}
+{"ticket": "My subscription payment failed", "expected": "Billing"}
+{"ticket": "There is an incorrect charge on my account", "expected": "Billing"}
+{"ticket": "The app crashes when I open it", "expected": "Technical"}
+{"ticket": "I cannot upload my documents", "expected": "Technical"}
+{"ticket": "The website shows a server error", "expected": "Technical"}
+{"ticket": "The application is running very slowly", "expected": "Technical"}
+{"ticket": "I cannot download my report", "expected": "Technical"}
+{"ticket": "I want to change my email address", "expected": "Account"}
+{"ticket": "Please reset my account password", "expected": "Account"}
+{"ticket": "I cannot access my profile settings", "expected": "Account"}
+{"ticket": "I want to update my personal details", "expected": "Account"}
+{"ticket": "Please deactivate my account", "expected": "Account"}
+{"ticket": "My payment was deducted two times", "expected": "Billing"}
+{"ticket": "The login page is not loading", "expected": "Technical"}
+{"ticket": "I forgot my account password", "expected": "Account"}
+{"ticket": "I have not received my payment receipt", "expected": "Billing"}
+{"ticket": "File attachment is failing during upload", "expected": "Technical"}

@@ -1,0 +1,5 @@
+# Task 4: Most Important Section
+
+1. The Context section mattered the most because it explains the three ticket categories.
+2. Without Context, the classifier may confuse Billing, Technical, and Account tickets.
+3. Examples are also useful because they show the classifier how to produce the expected output.

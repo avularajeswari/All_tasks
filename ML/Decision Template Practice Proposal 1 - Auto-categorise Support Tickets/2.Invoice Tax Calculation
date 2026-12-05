@@ -1,0 +1,8 @@
+### 5. Problem 2: Invoice Tax Calculation
+
+- **Problem:** Invoice tax calculation.
+- **Input:** Invoice amount and GST rate.
+- **Output:** Tax amount and total invoice amount.
+- **Constraints:** High accuracy, low cost, and explainability.
+- **Recommended Tool:** Python Function.
+- **Why:** Python functions perform accurate mathematical calculations and calculate tax amounts and invoice totals.

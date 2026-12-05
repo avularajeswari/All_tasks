@@ -1,0 +1,8 @@
+### 4. Problem 1: Leave Balance Lookup
+
+- **Problem:** Leave balance lookup.
+- **Input:** Employee ID and leave records.
+- **Output:** Remaining leave days.
+- **Constraints:** Fast response, low cost, and high accuracy.
+- **Recommended Tool:** SQL.
+- **Why:** SQL retrieves exact employee leave records from the database and helps find the remaining leave balance.

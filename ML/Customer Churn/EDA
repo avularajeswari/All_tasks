@@ -1,0 +1,273 @@
+
+# ==========================================================
+# TASK 1: DATA AND EDA - CUSTOMER CHURN PREDICTION
+# Project: Telco Customer Churn
+# ==========================================================
+
+# STEP 1: IMPORT LIBRARIES
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+from sklearn.model_selection import train_test_split
+
+sns.set_style("whitegrid")
+
+
+# ==========================================================
+# STEP 2: LOAD DATASET
+# ==========================================================
+
+df = pd.read_csv(
+    "Customer Churn/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+)
+
+print("\n========== FIRST FIVE ROWS ==========")
+print(df.head())
+
+
+# ==========================================================
+# STEP 3: CHECK DATA INFORMATION
+# ==========================================================
+
+print("\n========== DATASET SHAPE ==========")
+print(df.shape)
+
+print("\n========== DATA TYPES AND INFORMATION ==========")
+df.info()
+
+print("\n========== MISSING VALUES ==========")
+print(df.isnull().sum())
+
+print("\n========== DUPLICATE ROWS ==========")
+print(df.duplicated().sum())
+
+
+# ==========================================================
+# STEP 4: CONVERT TOTALCHARGES TO NUMERIC
+# ==========================================================
+
+df["TotalCharges"] = pd.to_numeric(
+    df["TotalCharges"],
+    errors="coerce"
+)
+
+print("\n========== MISSING VALUES AFTER CONVERSION ==========")
+print(df.isnull().sum())
+
+
+# ==========================================================
+# STEP 5: CHECK CLASS BALANCE
+# ==========================================================
+
+print("\n========== CHURN CLASS DISTRIBUTION ==========")
+print(df["Churn"].value_counts())
+
+print("\n========== CHURN PERCENTAGE ==========")
+print(
+    df["Churn"].value_counts(normalize=True) * 100
+)
+
+
+# ==========================================================
+# STEP 6: REMOVE CUSTOMER ID
+# ==========================================================
+
+df = df.drop(columns=["customerID"])
+
+
+# ==========================================================
+# STEP 7: SPLIT DATA IMMEDIATELY
+# HOLD OUT 20% TEST DATA
+# ==========================================================
+
+X = df.drop("Churn", axis=1)
+y = df["Churn"]
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.20,
+    random_state=42,
+    stratify=y
+)
+
+print("\n========== TRAINING DATA ==========")
+print("X_train shape:", X_train.shape)
+print("y_train shape:", y_train.shape)
+
+print("\n========== TESTING DATA ==========")
+print("X_test shape:", X_test.shape)
+print("y_test shape:", y_test.shape)
+
+
+# ==========================================================
+# STEP 8: CREATE TRAINING DATA FOR EDA
+# USE ONLY TRAINING DATA FOR EDA
+# ==========================================================
+
+train_df = X_train.copy()
+train_df["Churn"] = y_train
+
+print("\n========== TRAINING DATA FOR EDA ==========")
+print(train_df.head())
+
+
+# ==========================================================
+# CHART 1: CHURN DISTRIBUTION
+# ==========================================================
+
+plt.figure(figsize=(6, 4))
+
+sns.countplot(
+    data=train_df,
+    x="Churn",
+    hue="Churn",
+    palette="Set2",
+    legend=False
+)
+
+plt.title("Customer Churn Distribution")
+plt.xlabel("Customer Churn")
+plt.ylabel("Number of Customers")
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================================
+# CHART 2: CHURN VS CONTRACT TYPE
+# ==========================================================
+
+plt.figure(figsize=(8, 5))
+
+sns.countplot(
+    data=train_df,
+    x="Contract",
+    hue="Churn",
+    palette="Set1"
+)
+
+plt.title("Churn vs Contract Type")
+plt.xlabel("Contract Type")
+plt.ylabel("Number of Customers")
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================================
+# CHART 3: CHURN VS MONTHLY CHARGES
+# ==========================================================
+
+plt.figure(figsize=(8, 5))
+
+sns.boxplot(
+    data=train_df,
+    x="Churn",
+    y="MonthlyCharges",
+    hue="Churn",
+    palette="Set2",
+    legend=False
+)
+
+plt.title("Churn vs Monthly Charges")
+plt.xlabel("Customer Churn")
+plt.ylabel("Monthly Charges")
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================================
+# CHART 4: CHURN VS CUSTOMER TENURE
+# ==========================================================
+
+plt.figure(figsize=(8, 5))
+
+sns.boxplot(
+    data=train_df,
+    x="Churn",
+    y="tenure",
+    hue="Churn",
+    palette="Set3",
+    legend=False
+)
+
+plt.title("Churn vs Customer Tenure")
+plt.xlabel("Customer Churn")
+plt.ylabel("Tenure (Months)")
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================================
+# CHART 5: CHURN VS INTERNET SERVICE
+# ==========================================================
+
+plt.figure(figsize=(8, 5))
+
+sns.countplot(
+    data=train_df,
+    x="InternetService",
+    hue="Churn",
+    palette="coolwarm"
+)
+
+plt.title("Churn vs Internet Service")
+plt.xlabel("Internet Service")
+plt.ylabel("Number of Customers")
+plt.tight_layout()
+plt.show()
+
+
+# ==========================================================
+# STEP 9: PROJECT ASSUMPTIONS
+# ==========================================================
+
+print("\n========== PROJECT ASSUMPTIONS ==========")
+
+assumptions = [
+    "Churn = Yes means the customer has left the company.",
+    "Churn = No means the customer is still with the company.",
+    "CustomerID is only an identifier, so it is removed.",
+    "Customer details can help predict customer churn.",
+    "Historical customer behaviour is useful for prediction.",
+    "The target column is Churn.",
+    "This is a binary classification problem."
+]
+
+for i, assumption in enumerate(assumptions, start=1):
+    print(f"{i}. {assumption}")
+
+
+# ==========================================================
+# STEP 10: METRIC SELECTION
+# ==========================================================
+
+print("\n========== METRIC SELECTION ==========")
+
+print("Selected Metric: F1 Score")
+
+print("\nReasons:")
+print("1. Customer churn data is imbalanced.")
+print("2. Precision helps reduce incorrect churn predictions.")
+print("3. Recall helps identify actual customers who may leave.")
+print("4. F1 Score balances precision and recall.")
+print("5. Therefore, F1 Score is selected as the main metric.")
+
+
+# ==========================================================
+# STEP 11: FINAL DATASET INFORMATION
+# ==========================================================
+
+print("\n========== FINAL PROJECT SUMMARY ==========")
+
+print("Project: Customer Churn Prediction")
+print("Dataset: Telco Customer Churn")
+print("Total records:", len(df))
+print("Training records:", len(X_train))
+print("Testing records:", len(X_test))
+print("Number of EDA charts: 5")
+print("Selected metric: F1 Score")
+
+print("\n========== TASK 1 COMPLETED ==========")

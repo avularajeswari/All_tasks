@@ -1,0 +1,8 @@
+### 6. Problem 3: Resume Screening
+
+- **Problem:** Resume screening.
+- **Input:** Candidate resumes and job descriptions.
+- **Output:** Candidate suitability score and shortlisted candidates.
+- **Constraints:** Fairness, explainability, and moderate response time.
+- **Recommended Tool:** Machine Learning + Fixed Rules.
+- **Why:** Machine Learning helps identify matching skills and experience, while fixed rules check required qualifications. HR makes the final hiring decision.

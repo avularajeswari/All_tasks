@@ -1,0 +1,13 @@
+## 2. Technology Mapping
+
+1. **Calculation → Python Function:** Python functions are used to perform mathematical calculations such as salary, tax, percentage, and totals.
+
+2. **Exact Lookup → SQL:** SQL is used to retrieve exact information from databases, such as employee details and leave balances.
+
+3. **Fixed Rule → If/Else:** If/Else statements are used to apply predefined conditions and rules.
+
+4. **Prediction from History → Machine Learning:** Machine Learning uses historical data to identify patterns and predict future results.
+
+5. **Answer from Documents → RAG + LLM:** RAG retrieves relevant information from documents, and an LLM generates answers based on that information.
+
+6. **Multi-step Process → Agent:** An AI Agent performs and coordinates multiple tasks using different tools and systems.

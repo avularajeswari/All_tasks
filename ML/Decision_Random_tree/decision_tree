@@ -1,0 +1,301 @@
+
+# ==========================================
+# WEEK 2 - DAY 2
+# TASK 1: DECISION TREE CLASSIFICATION
+# DATASET: WINE DATASET
+# ==========================================
+
+# STEP 1: IMPORT LIBRARIES
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+
+from sklearn.datasets import load_wine
+from sklearn.model_selection import train_test_split, GridSearchCV
+from sklearn.tree import DecisionTreeClassifier, plot_tree, export_text
+from sklearn.metrics import accuracy_score, classification_report
+
+
+# ==========================================
+# STEP 2: LOAD WINE DATASET
+# ==========================================
+
+wine = load_wine()
+
+X = wine.data
+y = wine.target
+
+print("Dataset Shape:", X.shape)
+print("Features:", wine.feature_names)
+print("Target Classes:", wine.target_names)
+
+
+# ==========================================
+# STEP 3: SPLIT TRAINING AND TESTING DATA
+# ==========================================
+
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+
+print("\nTraining Data:", X_train.shape)
+print("Testing Data:", X_test.shape)
+
+
+# ==========================================
+# STEP 4: DECISION TREE USING GINI
+# ==========================================
+
+gini_tree = DecisionTreeClassifier(
+    criterion="gini",
+    random_state=42
+)
+
+gini_tree.fit(X_train, y_train)
+
+gini_pred = gini_tree.predict(X_test)
+
+gini_accuracy = accuracy_score(y_test, gini_pred)
+
+print("\nGini Accuracy:", gini_accuracy)
+
+
+# ==========================================
+# STEP 5: DECISION TREE USING ENTROPY
+# ==========================================
+
+entropy_tree = DecisionTreeClassifier(
+    criterion="entropy",
+    random_state=42
+)
+
+entropy_tree.fit(X_train, y_train)
+
+entropy_pred = entropy_tree.predict(X_test)
+
+entropy_accuracy = accuracy_score(y_test, entropy_pred)
+
+print("Entropy Accuracy:", entropy_accuracy)
+
+
+# ==========================================
+# STEP 6: COMPARE GINI AND ENTROPY
+# ==========================================
+
+comparison = pd.DataFrame({
+    "Criterion": ["Gini", "Entropy"],
+    "Test Accuracy": [gini_accuracy, entropy_accuracy]
+})
+
+print("\nGini vs Entropy Comparison:")
+print(comparison.to_string(index=False))
+
+
+# ==========================================
+# STEP 7: HYPERPARAMETER TUNING
+# max_depth AND min_samples_leaf
+# ==========================================
+
+tree = DecisionTreeClassifier(random_state=42)
+
+param_grid = {
+    "criterion": ["gini", "entropy"],
+    "max_depth": [2, 3, 4, 5, None],
+    "min_samples_leaf": [1, 2, 4, 5]
+}
+
+grid_search = GridSearchCV(
+    estimator=tree,
+    param_grid=param_grid,
+    cv=5,
+    scoring="accuracy",
+    n_jobs=-1
+)
+
+grid_search.fit(X_train, y_train)
+
+print("\nBest Parameters:")
+print(grid_search.best_params_)
+
+print("\nBest Cross Validation Accuracy:")
+print(grid_search.best_score_)
+
+
+# ==========================================
+# STEP 8: BEST MODEL AND TEST ACCURACY
+# ==========================================
+
+best_tree = grid_search.best_estimator_
+
+best_pred = best_tree.predict(X_test)
+
+best_accuracy = accuracy_score(y_test, best_pred)
+
+print("\nBest Model Test Accuracy:", best_accuracy)
+
+print("\nClassification Report:")
+
+print(classification_report(
+    y_test,
+    best_pred,
+    target_names=wine.target_names
+))
+
+
+# ==========================================
+# STEP 9: PLOT DECISION TREE
+# MAXIMUM DISPLAY DEPTH = 3
+# ==========================================
+
+plt.figure(figsize=(24, 14))
+
+plot_tree(
+    best_tree,
+    feature_names=wine.feature_names,
+    class_names=wine.target_names,
+    filled=True,
+    rounded=True,
+    max_depth=3,
+    fontsize=9
+)
+
+plt.title("Decision Tree - Wine Classification")
+
+plt.savefig(
+    "decision_tree_wine.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+
+plt.show()
+
+print("\nDecision Tree image saved successfully!")
+
+
+# ==========================================
+# STEP 10: PRINT TREE RULES
+# ==========================================
+
+print("\nDecision Tree Rules:\n")
+
+tree_rules = export_text(
+    best_tree,
+    feature_names=wine.feature_names,
+    max_depth=2
+)
+
+print(tree_rules)
+
+
+# ==========================================
+# STEP 11: EXPLAIN FIRST TWO SPLITS
+# ==========================================
+
+tree_structure = best_tree.tree_
+
+feature_names = wine.feature_names
+
+root_feature = feature_names[tree_structure.feature[0]]
+root_threshold = tree_structure.threshold[0]
+
+print("\nFIRST SPLIT:")
+print(
+    f"The tree checks whether {root_feature} "
+    f"is <= {root_threshold:.3f}"
+)
+
+left_child = tree_structure.children_left[0]
+right_child = tree_structure.children_right[0]
+
+print("\nSECOND SPLITS:")
+
+for child, branch in [
+    (left_child, "Left branch"),
+    (right_child, "Right branch")
+]:
+
+    if tree_structure.feature[child] != -2:
+
+        feature = feature_names[tree_structure.feature[child]]
+        threshold = tree_structure.threshold[child]
+
+        print(
+            f"{branch}: The tree checks whether "
+            f"{feature} <= {threshold:.3f}"
+        )
+
+    else:
+        print(f"{branch}: This is already a leaf node.")
+
+
+# ==========================================
+# STEP 12: FEATURE IMPORTANCE
+# ==========================================
+
+importance = best_tree.feature_importances_
+
+feature_table = pd.DataFrame({
+    "Feature": wine.feature_names,
+    "Importance": importance
+})
+
+feature_table = feature_table.sort_values(
+    by="Importance",
+    ascending=False
+)
+
+top_5 = feature_table.head(5)
+
+print("\nTOP 5 IMPORTANT FEATURES:")
+
+print(top_5.to_string(index=False))
+
+
+# ==========================================
+# STEP 13: SAVE FEATURE IMPORTANCE TABLE
+# ==========================================
+
+top_5.to_csv(
+    "top_5_feature_importance.csv",
+    index=False
+)
+
+print("\nFeature importance table saved successfully!")
+
+
+# ==========================================
+# STEP 14: PLOT FEATURE IMPORTANCE
+# ==========================================
+
+plt.figure(figsize=(10, 6))
+
+plt.barh(
+    top_5["Feature"],
+    top_5["Importance"],
+    color="skyblue"
+)
+
+plt.xlabel("Importance")
+plt.ylabel("Features")
+
+plt.title("Top 5 Important Features - Wine Dataset")
+
+plt.gca().invert_yaxis()
+
+plt.tight_layout()
+
+plt.savefig(
+    "feature_importance.png",
+    dpi=300,
+    bbox_inches="tight"
+)
+plt.show()
+# ==========================================
+# PROGRAM COMPLETED
+# ==========================================
+print("\nAll Decision Tree Tasks Completed!")

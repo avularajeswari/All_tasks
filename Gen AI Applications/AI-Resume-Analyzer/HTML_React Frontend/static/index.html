@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer Chatbot</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 3px 15px #00000015;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        .upload-section {
+            padding: 15px;
+            background: #eff6ff;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .chat-box {
+            height: 400px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .message {
+            padding: 12px;
+            margin: 12px 0;
+            border-radius: 8px;
+            max-width: 85%;
+            overflow-wrap: anywhere;
+        }
+
+        .user {
+            background: #dbeafe;
+            margin-left: auto;
+        }
+
+        .bot {
+            background: #f1f5f9;
+            margin-right: auto;
+        }
+
+        .sources {
+            margin-top: 12px;
+            font-size: 13px;
+            color: #475569;
+        }
+
+        .sources ul {
+            padding-left: 20px;
+        }
+
+        .chat-input {
+            display: flex;
+            gap: 10px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 11px 16px;
+            border: none;
+            background: #2563eb;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .draft-btn {
+            margin-top: 12px;
+            background: #16a34a;
+        }
+
+        .email-section {
+            margin-top: 25px;
+            padding: 15px;
+            background: #f0fdf4;
+            border-radius: 8px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 180px;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-family: Arial;
+            resize: vertical;
+        }
+
+        .status {
+            margin: 10px 0;
+            color: #2563eb;
+        }
+
+        .error {
+            color: #dc2626;
+        }
+
+        .success {
+            color: #15803d;
+        }
+
+        .file-name {
+            font-size: 13px;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Analyzer Chatbot</h1>
+
+    <!-- Document Upload -->
+    <div class="upload-section">
+        <h3>Upload Your Document</h3>
+
+        <input type="file" id="fileInput"
+               accept=".pdf,.docx,.txt">
+
+        <button onclick="uploadDocument()" id="uploadBtn">
+            Upload Document
+        </button>
+
+        <div id="uploadStatus" class="status"></div>
+        <div id="fileList" class="file-name"></div>
+    </div>
+
+    <!-- Chat Messages -->
+    <h3>Chat with AI</h3>
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">
+            Hello! Upload your resume and ask me
+            any questions about it.
+        </div>
+    </div>
+
+    <!-- Message Input -->
+    <div class="chat-input">
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Ask something about your resume..."
+            onkeydown="if(event.key === 'Enter') sendMessage()"
+        >
+
+        <button onclick="sendMessage()" id="sendBtn">
+            Send
+        </button>
+
+    </div>
+
+    <div id="chatStatus" class="status"></div>
+
+    <!-- Email Draft -->
+    <div class="email-section">
+
+        <h3>Email Draft</h3>
+
+        <textarea
+            id="emailDraft"
+            placeholder="Your generated email draft will appear here..."
+        ></textarea>
+
+        <button onclick="copyEmail()">
+            Copy Email
+        </button>
+
+        <div id="emailStatus" class="status"></div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+const API_URL = window.location.origin;
+
+let uploadedDocuments = [];
+
+// Display messages
+function addMessage(text, type, sources = [], originalQuestion = "") {
+
+    const chatBox = document.getElementById("chatBox");
+
+    const messageDiv = document.createElement("div");
+    messageDiv.className = "message " + type;
+
+    const content = document.createElement("div");
+    content.textContent = text;
+
+    messageDiv.appendChild(content);
+
+    if (type === "bot") {
+
+        const sourceDiv = document.createElement("div");
+        sourceDiv.className = "sources";
+
+        const heading = document.createElement("strong");
+        heading.textContent = "Sources:";
+
+        sourceDiv.appendChild(heading);
+
+        const list = document.createElement("ul");
+
+        sources.forEach(source => {
+            const li = document.createElement("li");
+            li.textContent = source;
+            list.appendChild(li);
+        });
+
+        if (sources.length === 0) {
+            const li = document.createElement("li");
+            li.textContent = "No sources available";
+            list.appendChild(li);
+        }
+
+        sourceDiv.appendChild(list);
+        messageDiv.appendChild(sourceDiv);
+
+        const draftButton = document.createElement("button");
+        draftButton.textContent = "Draft Email";
+        draftButton.className = "draft-btn";
+
+        draftButton.onclick = () => {
+            generateEmail(originalQuestion, text, sources);
+        };
+
+        messageDiv.appendChild(draftButton);
+    }
+
+    chatBox.appendChild(messageDiv);
+
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+
+// Upload document
+async function uploadDocument() {
+
+    const fileInput = document.getElementById("fileInput");
+    const status = document.getElementById("uploadStatus");
+    const button = document.getElementById("uploadBtn");
+
+    if (!fileInput.files.length) {
+        status.textContent = "Please select a file first.";
+        status.className = "status error";
+        return;
+    }
+
+    const file = fileInput.files[0];
+
+    const formData = new FormData();
+    formData.append("file", file);
+
+    button.disabled = true;
+    status.textContent = "Uploading document...";
+    status.className = "status";
+
+    try {
+
+        const response = await fetch(
+            `${API_URL}/documents`,
+            {
+                method: "POST",
+                body: formData
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Upload failed.");
+        }
+
+        uploadedDocuments.push(data.document_id);
+
+        document.getElementById("fileList").textContent =
+            "Uploaded: " + data.filename;
+
+        status.textContent = data.message;
+        status.className = "status success";
+
+        fileInput.value = "";
+
+    } catch (error) {
+
+        status.textContent =
+            error.message || "Unable to upload document.";
+
+        status.className = "status error";
+
+    } finally {
+        button.disabled = false;
+    }
+}
+
+
+// Send chat message
+async function sendMessage() {
+
+    const input = document.getElementById("messageInput");
+    const button = document.getElementById("sendBtn");
+    const status = document.getElementById("chatStatus");
+
+    const message = input.value.trim();
+
+    if (!message) return;
+
+    addMessage(message, "user");
+
+    input.value = "";
+    button.disabled = true;
+
+    status.textContent = "AI is thinking...";
+    status.className = "status";
+
+    try {
+
+        const response = await fetch(`${API_URL}/chat`, {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                message: message,
+                document_ids: uploadedDocuments
+            })
+
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Chat request failed.");
+        }
+
+        addMessage(
+            data.answer,
+            "bot",
+            data.sources || [],
+            message
+        );
+
+        status.textContent = "";
+
+    } catch (error) {
+
+        addMessage(
+            "Sorry, something went wrong. " + error.message,
+            "bot"
+        );
+
+        status.textContent = "Please try again.";
+        status.className = "status error";
+
+    } finally {
+
+        button.disabled = false;
+
+    }
+}
+
+
+// Generate email draft
+async function generateEmail(question, answer, sources) {
+
+    const draftArea = document.getElementById("emailDraft");
+    const status = document.getElementById("emailStatus");
+
+    status.textContent = "Generating email draft...";
+    status.className = "status";
+
+    try {
+
+        const response = await fetch(
+            `${API_URL}/draft-email`,
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    message: question,
+                    answer: answer,
+                    sources: sources
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.detail || "Email generation failed.");
+        }
+
+        draftArea.value = data.draft;
+
+        status.textContent = "Email draft generated successfully!";
+        status.className = "status success";
+
+        draftArea.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    } catch (error) {
+
+        status.textContent =
+            error.message || "Unable to generate email.";
+
+        status.className = "status error";
+
+    }
+}
+
+
+// Copy email
+async function copyEmail() {
+
+    const draft = document.getElementById("emailDraft").value;
+    const status = document.getElementById("emailStatus");
+
+    if (!draft.trim()) {
+        status.textContent = "No email draft to copy.";
+        status.className = "status error";
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(draft);
+        status.textContent = "Email copied successfully!";
+        status.className = "status success";
+    } catch (error) {
+        status.textContent = "Unable to copy. Please select and copy manually.";
+        status.className = "status error";
+    }
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+### 8. Problem 5: Predicting Attrition
+
+- **Problem:** Predicting employee attrition.
+- **Input:** Historical employee data, attendance, salary, and job satisfaction.
+- **Output:** Employee attrition risk (High, Medium, or Low).
+- **Constraints:** Accuracy, explainability, and moderate cost.
+- **Recommended Tool:** Machine Learning.
+- **Why:** Machine Learning learns patterns from historical employee data and predicts the possibility of employees leaving the company.

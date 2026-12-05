@@ -1,0 +1,12 @@
+## 12. Human Approval Required
+
+| Problem | Human Approval | Reason |
+|---|---|---|
+| Leave Balance Lookup | No | It retrieves existing employee information. |
+| Invoice Tax Calculation | Yes, before final filing/payment when required | Tax calculations should be verified. |
+| Resume Screening | Yes | HR must make the final hiring decision. |
+| HR Policy Q&A | Sometimes | HR should verify important or unclear policy answers. |
+| Predicting Attrition | Yes | Managers should review predictions before taking action. |
+| Auto-reply to Emails | Sometimes | Sensitive emails should be reviewed before sending. |
+| Monthly Payroll Run | Yes | Payroll must be checked and approved before payment. |
+| Onboarding Workflow | Yes | HR or IT must approve sensitive access and permissions.

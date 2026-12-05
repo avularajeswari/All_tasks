@@ -1,0 +1,8 @@
+### 10. Problem 7: Monthly Payroll Run
+
+- **Problem:** Monthly payroll processing.
+- **Input:** Employee salary, attendance, overtime, and deductions.
+- **Output:** Monthly salary slips and payroll reports.
+- **Constraints:** High accuracy, security, and explainability.
+- **Recommended Tool:** Python + SQL + If/Else.
+- **Why:** SQL retrieves employee records, Python calculates salaries, and If/Else applies fixed payroll rules. Human approval is required before final salary payments.

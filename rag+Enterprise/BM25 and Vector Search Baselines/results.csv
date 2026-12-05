@@ -1,0 +1,11 @@
+Question,BM25 hit (Y/N),Vector hit (Y/N)
+What is policy number HR-204?,Y,Y
+What is policy number HR-305?,Y,Y
+What is policy number HR-410?,Y,Y
+Which policy mentions annual leave?,Y,Y
+Which policy mentions attendance?,Y,Y
+How many days can employees take off every year?,Y,Y
+When do workers receive their monthly salary?,Y,Y
+How long should an employee work each day?,Y,Y
+Can unused vacation days be transferred to the next year?,Y,Y
+What should an employee do if they expect to arrive late?,Y,Y

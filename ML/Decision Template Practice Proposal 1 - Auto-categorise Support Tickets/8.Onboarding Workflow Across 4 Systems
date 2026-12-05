@@ -1,0 +1,8 @@
+### 11. Problem 8: Onboarding Workflow Across 4 Systems
+
+- **Problem:** Employee onboarding across four different systems.
+- **Input:** Employee details, joining date, role, and department.
+- **Output:** Employee accounts created and onboarding tasks completed.
+- **Constraints:** Reliability, security, and cost.
+- **Recommended Tool:** AI Agent + APIs.
+- **Why:** An AI Agent coordinates multiple steps across four different systems using APIs and helps automate the employee onboarding process. Human approval is required for sensitive access and permissions.

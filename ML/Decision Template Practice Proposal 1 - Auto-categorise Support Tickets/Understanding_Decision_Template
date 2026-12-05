@@ -1,0 +1,10 @@
+## 3. Understanding the Decision Template
+
+The decision template helps us select the correct technology for a business problem.
+
+- Problem: The task that needs to be solved.
+- Input: The information provided to the system.
+- Output: The expected result.
+- Constraints: Requirements such as latency, cost, and explainability.
+- Recommended Tool: The suitable technology for solving the problem.
+- Why: The reason for selecting that technology.

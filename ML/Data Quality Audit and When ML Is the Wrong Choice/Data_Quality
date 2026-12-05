@@ -1,0 +1,57 @@
+import pandas as pd
+df = pd.read_csv("customers_raw.csv")
+
+# Data Quality Audit
+rows_before = len(df)
+missing_percentage = (df.isna().sum() / rows_before) * 100
+duplicate_count = df.duplicated().sum()
+
+invalid_age = (df["age"] < 0) | (df["age"] > 100)
+invalid_age_count = invalid_age.sum()
+
+print("Missing percentage per column:")
+print(missing_percentage)
+
+print("Duplicate rows:", duplicate_count)
+print("Invalid ages:", invalid_age_count)
+
+# Clean data
+clean_df = df.copy()
+
+# Remove duplicates
+clean_df = clean_df.drop_duplicates()
+
+# Standardize text
+clean_df["name"] = clean_df["name"].str.strip().str.title()
+clean_df["city"] = clean_df["city"].str.strip().str.title()
+clean_df["email"] = clean_df["email"].str.strip().str.lower()
+
+# Flag missing emails and replace missing values
+clean_df["email_status"] = clean_df["email"].isna().map(
+    {True: "Missing", False: "Valid"}
+)
+clean_df["email"] = clean_df["email"].fillna("MISSING")
+# Remove invalid ages
+clean_df = clean_df[
+    (clean_df["age"] >= 0) & (clean_df["age"] <= 100)
+].copy()
+# Validate phone numbers
+clean_df["phone_status"] = clean_df["phone"].astype(str).str.fullmatch(
+    r"\d{10}"
+).map({True: "Valid", False: "Invalid"})
+# Flag invalid phone numbers
+clean_df.loc[
+    clean_df["phone_status"] == "Invalid", "phone"
+] = pd.NA
+# Save cleaned CSV
+clean_df.to_csv("customers_clean.csv", index=False)
+rows_after = len(clean_df)
+# Before and After Summary
+print("\n========== DATA QUALITY SUMMARY ==========")
+print(f"Rows before: {rows_before} | after: {rows_after}")
+print(
+    f"Missing email: {missing_percentage['email']:.1f}% "
+    "-> 0% (flagged)"
+)
+print(f"Duplicates removed: {duplicate_count}")
+print(f"Invalid ages fixed: {invalid_age_count}")

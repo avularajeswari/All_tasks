@@ -1,0 +1,36 @@
+
+# Metrics on Imbalanced Data – Conclusion
+
+We created an imbalanced dataset using `make_classification()` with `weights=[0.95, 0.05]`.
+
+The dataset contained 947 genuine transactions and 53 fraudulent transactions.
+
+First, we trained a model that always predicts the majority class (Class 0). It achieved 94.7% accuracy, but its Precision, Recall and F1-score for fraud were all zero.
+
+Next, we trained a Logistic Regression model. It achieved:
+- Fraud Precision: 0.69
+- Fraud Recall: 0.34
+- Fraud F1-score: 0.46
+
+The confusion matrix was:
+
+`[[939, 8], [35, 18]]`
+
+Then, we trained Logistic Regression using `class_weight='balanced'`.
+
+Its results were:
+- Fraud Precision: 0.26
+- Fraud Recall: 0.83
+- Fraud F1-score: 0.39
+
+The confusion matrix was:
+
+`[[821, 126], [9, 44]]`
+
+**Conclusion:**
+
+Using `class_weight='balanced'` increased fraud Recall from 0.34 to 0.83. This means the model detected more fraudulent transactions.
+
+However, the F1-score decreased from 0.46 to 0.39 because Precision decreased due to more false positive predictions.
+
+Therefore, class balancing improves minority-class detection, but it can also increase false alarms. The appropriate model depends on the business requirement.

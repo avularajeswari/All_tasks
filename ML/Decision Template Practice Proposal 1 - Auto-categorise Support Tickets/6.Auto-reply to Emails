@@ -1,0 +1,8 @@
+### 9. Problem 6: Auto-reply to Emails
+
+- **Problem:** Automatically replying to emails.
+- **Input:** Incoming emails and previous conversation history.
+- **Output:** Suggested email replies.
+- **Constraints:** Fast response, low cost, and human review for sensitive emails.
+- **Recommended Tool:** LLM.
+- **Why:** An LLM understands email content and generates suitable replies in natural language.

@@ -1,0 +1,13 @@
+## 13. Two Problems Most Often Wrongly Solved with an LLM
+
+### 1. Invoice Tax Calculation
+
+- Wrong Tool: LLM.
+- Correct Tool: Python Function.
+- Reason: LLMs may produce incorrect mathematical results. Python functions provide accurate tax calculations when given the correct inputs.
+
+### 2. Leave Balance Lookup
+
+- Wrong Tool: LLM.
+- Correct Tool: SQL.
+- Reason: LLMs do not automatically know the latest employee leave records. SQL retrieves exact information from the company database.

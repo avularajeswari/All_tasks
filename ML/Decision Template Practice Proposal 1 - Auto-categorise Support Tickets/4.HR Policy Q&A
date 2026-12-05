@@ -1,0 +1,8 @@
+### 7. Problem 4: HR Policy Q&A
+
+- **Problem:** HR policy question and answering.
+- **Input:** Employee questions and HR policy documents.
+- **Output:** Answers based on company HR policies.
+- **Constraints:** Fast response, low cost, and reliable answers.
+- **Recommended Tool:** RAG + LLM.
+- **Why:** RAG retrieves relevant information from HR documents, and the LLM generates understandable answers based on the retrieved information.

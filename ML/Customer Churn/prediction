@@ -1,0 +1,76 @@
+
+import pandas as pd
+import joblib
+from pathlib import Path
+
+# Find project folder
+BASE_DIR = Path(__file__).resolve().parent
+
+# Load saved model
+model = joblib.load(BASE_DIR / "customer_churn_model.pkl")
+
+# Load original dataset to recreate training columns
+df = pd.read_csv(
+    BASE_DIR / "Customer Churn/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+)
+
+df = df.drop("customerID", axis=1)
+
+df["TotalCharges"] = pd.to_numeric(
+    df["TotalCharges"], errors="coerce"
+)
+
+df = df.dropna()
+
+# Recreate encoded training columns
+df = pd.get_dummies(df, drop_first=True)
+
+X_columns = df.drop("Churn_Yes", axis=1).columns
+
+# Load new customer data
+new_data = pd.read_csv(BASE_DIR / "new_customers.csv")
+
+# Remove ID and target columns if present
+new_data = new_data.drop(
+    columns=["customerID", "Churn"],
+    errors="ignore"
+)
+
+# Convert TotalCharges
+new_data["TotalCharges"] = pd.to_numeric(
+    new_data["TotalCharges"], errors="coerce"
+)
+
+# Encode categorical features
+new_data = pd.get_dummies(
+    new_data, drop_first=True
+)
+
+# Match training columns
+new_data = new_data.reindex(
+    columns=X_columns,
+    fill_value=0
+)
+
+# Check missing values
+if new_data.isnull().any().any():
+    raise ValueError("Please fix missing values in new_customers.csv")
+
+# Predict
+predictions = model.predict(new_data)
+
+probabilities = model.predict_proba(new_data)[:, 1]
+
+# Save results
+results = pd.DataFrame({
+    "prediction": predictions,
+    "churn_probability": probabilities
+})
+
+results.to_csv(
+    BASE_DIR / "predictions.csv",
+    index=False
+)
+
+print("Predictions generated successfully!")
+print(results)

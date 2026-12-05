@@ -1,0 +1,37 @@
+text,category,cluster
+payment failed during checkout,Billing,1
+refund not received,Billing,2
+charged twice for subscription,Billing,2
+invoice has incorrect amount,Billing,2
+wrong amount deducted,Billing,2
+payment pending,Billing,1
+card charged incorrectly,Billing,2
+subscription payment issue,Billing,1
+cannot receive invoice,Billing,2
+duplicate payment,Billing,1
+billing statement incorrect,Billing,2
+refund processing delayed,Billing,2
+subscription renewal failed,Billing,1
+credit card payment declined,Billing,1
+cannot login to my account,Account,2
+password reset not working,Account,2
+unable to update profile,Account,2
+cannot access dashboard,Account,2
+forgot my password,Account,2
+email verification failed,Account,1
+cannot change username,Account,2
+login page not responding,Account,2
+profile update failed,Account,1
+account verification problem,Account,2
+login authentication error,Account,0
+application crashes on startup,Technical,2
+website loading very slowly,Technical,2
+server connection error,Technical,0
+software installation failed,Technical,1
+network connection problem,Technical,2
+app crashes frequently,Technical,2
+system timeout error,Technical,0
+database connection error,Technical,0
+software bug after update,Technical,2
+system running slowly,Technical,2
+feature not working,Technical,2

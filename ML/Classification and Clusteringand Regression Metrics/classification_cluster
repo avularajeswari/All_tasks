@@ -1,0 +1,72 @@
+
+import pandas as pd
+
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
+from sklearn.cluster import KMeans
+
+# 1. Load Iris dataset
+iris = load_iris()
+
+X = iris.data
+y = iris.target
+
+# 2. Split dataset (80% training, 20% testing)
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42,
+    stratify=y
+)
+
+# 3. Supervised Learning - Logistic Regression
+model = LogisticRegression(max_iter=200)
+
+model.fit(X_train, y_train)
+
+# Prediction
+y_pred = model.predict(X_test)
+
+# Evaluation
+accuracy = accuracy_score(y_test, y_pred)
+f1 = f1_score(y_test, y_pred, average="macro")
+cm = confusion_matrix(y_test, y_pred)
+
+print("========== CLASSIFICATION ==========")
+
+print(f"Accuracy: {accuracy:.2f}")
+print(f"F1 (macro): {f1:.2f}")
+
+print("\nConfusion Matrix:")
+print(cm)
+
+# 4. Unsupervised Learning - KMeans
+kmeans = KMeans(
+    n_clusters=3,
+    random_state=42,
+    n_init=10
+)
+
+clusters = kmeans.fit_predict(X)
+
+# Cluster sizes
+cluster_sizes = pd.Series(clusters).value_counts().sort_index()
+
+print("\n========== CLUSTERING ==========")
+
+print("KMeans cluster sizes:", cluster_sizes.tolist())
+
+# 5. Compare clusters with real species
+comparison = pd.crosstab(
+    pd.Series(y, name="Actual Species"),
+    pd.Series(clusters, name="KMeans Cluster")
+)
+print("\n========== CLUSTER COMPARISON ==========")
+
+print(comparison)
+
+
+

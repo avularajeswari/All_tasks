@@ -1,0 +1,47 @@
+text,category
+Payment failed during checkout,Billing
+Refund not received,Billing
+Charged twice for subscription,Billing
+Invoice has incorrect amount,Billing
+Wrong amount deducted,billing
+Payment pending,BILLING
+Card charged incorrectly,Billing
+Subscription payment issue,Billing
+Cannot receive invoice,Billing
+Duplicate payment,Billing
+,Billing
+Billing statement incorrect,Billing
+Refund processing delayed,Billing
+Subscription renewal failed,Billing
+Credit card payment declined,Billing
+Cannot login to my account,Account
+Password reset not working,Account
+Unable to update profile,Account
+Cannot access dashboard,Account
+Forgot my password,Account
+Account locked,
+Email verification failed,Account
+Cannot change username,ACCOUNT
+Login page not responding,Account
+Profile update failed,Account
+Account verification problem,Account
+Login authentication error,Account
+Application crashes on startup,Technical
+Website loading very slowly,Technical
+Server connection error,Technical
+,Technical
+Software installation failed,Technical
+Network connection problem,Technical
+App crashes frequently,Technical
+System timeout error,technical
+Unable to download report,
+Database connection error,Technical
+Software bug after update,Technical
+System running slowly,Technical
+Feature not working,Technical
+,Billing
+Cannot login to my account,Account
+Application crashes on startup,Technical
+Refund not received,Billing
+Wrong amount deducted,Billing
+Payment pending,BILLING

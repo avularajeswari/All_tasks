@@ -1,0 +1,113 @@
+
+import pandas as pd
+import numpy as np
+
+from sklearn.datasets import load_diabetes
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
+
+# 1. Load Diabetes Dataset
+diabetes = load_diabetes()
+
+X = diabetes.data
+y = diabetes.target
+
+# 2. Split dataset (80% training, 20% testing)
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.2,
+    random_state=42
+)
+
+# 3. Train Linear Regression Model
+model = LinearRegression()
+
+model.fit(X_train, y_train)
+
+# Predict using Linear Regression
+y_pred = model.predict(X_test)
+
+# Calculate Regression Metrics
+lr_mae = mean_absolute_error(y_test, y_pred)
+
+lr_rmse = np.sqrt(mean_squared_error(y_test, y_pred))
+
+lr_r2 = r2_score(y_test, y_pred)
+
+
+# 4. Baseline Model
+# Always predict training target mean
+
+baseline_prediction = np.full(
+    len(y_test),
+    y_train.mean()
+)
+
+baseline_mae = mean_absolute_error(
+    y_test,
+    baseline_prediction
+)
+
+baseline_rmse = np.sqrt(
+    mean_squared_error(y_test, baseline_prediction)
+)
+
+baseline_r2 = r2_score(
+    y_test,
+    baseline_prediction
+)
+
+
+# 5. Print Results
+print("========== REGRESSION METRICS ==========")
+
+print("\nLinear Regression:")
+print("MAE:", round(lr_mae, 2))
+print("RMSE:", round(lr_rmse, 2))
+print("R2 Score:", round(lr_r2, 2))
+
+print("\nBaseline Model:")
+print("MAE:", round(baseline_mae, 2))
+print("RMSE:", round(baseline_rmse, 2))
+print("R2 Score:", round(baseline_r2, 2))
+
+
+# 6. Metrics Comparison Table
+results = pd.DataFrame({
+    "Model": ["Baseline", "Linear Regression"],
+    "MAE": [baseline_mae, lr_mae],
+    "RMSE": [baseline_rmse, lr_rmse],
+    "R2": [baseline_r2, lr_r2]
+})
+
+print("\n========== COMPARISON TABLE ==========")
+
+print(results.round(2).to_string(index=False))
+
+
+# 7. Model Comparison
+print("\n========== MODEL COMPARISON ==========")
+
+if lr_mae < baseline_mae and lr_rmse < baseline_rmse:
+    print("Linear Regression performs better than the baseline.")
+    print("The model learns useful patterns from the training data.")
+else:
+    print("Linear Regression does not outperform the baseline.")
+    print("More features or a different model may be required.")
+
+
+# 8. Three-line Explanation
+print("\n========== OBSERVATIONS ==========")
+
+print("1. Linear Regression predicts values using patterns learned from data.")
+print("2. The baseline predicts the same average value for every test sample.")
+print("3. A useful model should achieve lower MAE and RMSE than the baseline.")
+
+
+# 9. Metrics for Non-Technical Clients
+print("\n========== CLIENT EXPLANATION ==========")
+
+print("1. MAE is easy to explain because it shows the average prediction error.")
+print("2. RMSE is useful because it gives greater importance to large errors.")

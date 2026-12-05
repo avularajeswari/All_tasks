@@ -1,0 +1,33 @@
+customer_id,name,email,age,city,phone
+1,Arun,arun@gmail.com,25,Chennai,9876543210
+2,Priya,,30,chennai,987654321
+3,Kumar,kumar@gmail.com,35,CHENNAI ,98765
+4,Divya,divya@gmail.com,28,Bangalore,9876543213
+5,Rahul,,22, bangalore ,123
+6,Sneha,sneha@gmail.com,27,HYDERABAD,9876543215
+7,Vijay,vijay@gmail.com,40,Hyderabad,9876543216
+8,Anitha,,32,chennai,9876543217
+9,Suresh,suresh@gmail.com,29,Mumbai,9876543218
+10,Meena,,31,mumbai,9876543219
+11,Karthik,karthik@gmail.com,26,Chennai,9876543212
+12,Ravi,ravi@gmail.com,33,Delhi,9876543213
+13,Lakshmi,lakshmi@gmail.com,24,Bangalore,9876543214
+14,Manoj,manoj@gmail.com,250,BANGALORE,9876543215
+15,Deepa,,28,Mumbai,9876543216
+16,Ajay,ajay@gmail.com,36,Chennai,9876543217
+17,Nisha,nisha@gmail.com,36, chennai ,9876543218
+18,Surya,surya@gmail.com,-5,Hyderabad,9876543219
+19,Pooja,pooja@gmail.com,23,Delhi,9876543220
+20,Hari,hari@gmail.com,29,MUMBAI,9876543221
+21,Gokul,gokul@gmail.com,34,Bangalore,9876543222
+22,Swathi,swathi@gmail.com,27,chennai,9876543223
+23,Ram,ram@gmail.com,38,Hyderabad,9876543224
+24,John,john@gmail.com,45,Delhi,9876543225
+25,David,david@gmail.com,39,Mumbai,9876543226
+26,Ramesh,ramesh@gmail.com,32,Chennai,9876543227
+27,Kavya,kavya@gmail.com,26,Bangalore,9876543228
+28,Bala,bala@gmail.com,30,Delhi,9876543229
+29,Geetha,geetha@gmail.com,28,Hyderabad,9876543230
+1,Arun,arun@gmail.com,25,Chennai,9876543210
+2,Priya,,30,chennai,987654321
+3,Kumar,kumar@gmail.com,35,CHENNAI ,98765

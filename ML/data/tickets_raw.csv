@@ -1,0 +1,47 @@
+text,category
+Payment failed during checkout,Billing
+Cannot login to my account,Account
+Application crashes on startup,Technical
+Refund not received,Billing
+Password reset not working,Account
+Website loading very slowly,Technical
+Charged twice for subscription,Billing
+Unable to update profile,Account
+Server connection error,Technical
+Invoice has incorrect amount,Billing
+,Account
+App showing blank screen,Technical
+Payment failed during checkout,Billing
+Forgot my password,Account
+Software installation failed,Technical
+Subscription cancellation issue,
+Account locked,Account
+Network connection problem,Technical
+Refund not received,Billing
+Email verification failed,Account
+App crashes frequently,Technical
+Wrong amount deducted,billing
+Cannot change username,ACCOUNT
+System timeout error,technical
+Payment pending,BILLING
+,Account
+Unable to download report,Technical
+Card charged incorrectly,Billing
+Profile update failed,Account
+Database connection error,Technical
+Subscription payment issue,Billing
+Account verification problem,Account
+Software bug after update,Technical
+Cannot receive invoice,Billing
+Login authentication error,Account
+System running slowly,Technical
+Duplicate payment,Billing
+Account suspended,Account
+Feature not working,Technical
+Payment failed during checkout,Billing
+Refund not received,Billing
+Cannot login to my account,Account
+Application crashes on startup,Technical
+,Billing
+Unable to access account,
+System error occurred,Technical
