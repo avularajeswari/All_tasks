@@ -1,7 +1,0 @@
-POLICY ID: HR-204
-TITLE: Employee Leave Policy
-
-Every employee receives 20 annual leave days.
-Employees must apply for planned leave 3 days in advance.
-Unused annual leave can be carried forward up to 5 days.
-Manager approval is required before taking leave.

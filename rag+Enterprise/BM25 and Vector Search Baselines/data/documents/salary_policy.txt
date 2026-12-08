@@ -1,6 +1,0 @@
-POLICY ID: HR-305
-TITLE: Employee Salary Policy
-
-Employees receive salary on the last working day of every month.
-Employees can download payslips from the HR portal.
-Salary information is confidential.
