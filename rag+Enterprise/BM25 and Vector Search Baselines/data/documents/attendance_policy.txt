@@ -1,6 +1,0 @@
-POLICY ID: HR-410
-TITLE: Employee Attendance Policy
-
-Employees must work 8 hours per day.
-Employees must mark attendance when starting and finishing work.
-Employees should inform their manager if they expect to arrive late.
