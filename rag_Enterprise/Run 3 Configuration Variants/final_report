@@ -1,0 +1,91 @@
+# Run 3 Configuration Variants: RAG System Evaluation Report
+
+## 1. Introduction
+
+The objective of this project is to implement and compare three Retrieval-Augmented Generation (RAG) configurations. The experiment evaluates how chunk size, retrieval strategy, and reranking affect retrieval quality, answer quality, and execution time.
+
+Three configurations were implemented and tested using the same set of 30 golden questions.
+
+## 2. Project Objectives
+
+- Implement three different RAG configurations.
+- Compare vector retrieval and hybrid retrieval.
+- Evaluate the effect of adding a reranker.
+- Measure execution time and estimated inference cost.
+- Evaluate answer quality using four RAGAS metrics.
+- Identify the best-performing configuration based on experimental results.
+
+## 3. Dataset Description
+
+The experiment uses sample HR policy documents, including:
+
+- Attendance policy
+- Leave policy
+- Salary policy
+
+A golden dataset containing 30 questions was used to evaluate the three configurations.
+
+All three variants were tested against the same questions, resulting in 90 total question evaluations.
+
+**Note:** The documents and questions are synthetic sample data used for this experiment.
+
+## 4. Configuration Details
+
+### Variant A: Small Chunks with Vector Retrieval
+
+- Chunk size: 256
+- Chunk overlap: 40
+- Retrieval method: Vector retrieval
+- Reranker: Disabled
+
+### Variant B: Large Chunks with Hybrid Retrieval
+
+- Chunk size: 512
+- Chunk overlap: 80
+- Retrieval method: Hybrid retrieval
+- Reranker: Disabled
+
+### Variant C: Hybrid Retrieval with Reranking
+
+- Chunk size: 512
+- Chunk overlap: 80
+- Retrieval method: Hybrid retrieval
+- Reranker: Enabled
+
+## 5. Experimental Execution
+
+Each configuration was executed using all 30 golden questions.
+
+The experiment recorded:
+- Generated answers
+- Retrieved contexts
+- Execution time
+- Average execution time
+- Estimated inference cost
+
+All three configurations completed successfully.
+
+## 6. Evaluation Methodology
+
+The configurations were evaluated using four RAGAS metrics.
+
+1. **Faithfulness:** Measures whether the generated answer is supported by the retrieved context.
+2. **Answer Relevancy:** Measures how relevant the generated answer is to the question.
+3. **Context Precision:** Measures how relevant the retrieved context is to answering the question.
+4. **Context Recall:** Measures how much of the relevant information is retrieved.
+
+The evaluation used RAGAS with a locally running Ollama model (`qwen2.5:1.5b`) as the evaluation LLM.
+
+## 7. Experimental Results
+
+### RAGAS Metric Comparison
+
+| Metric | Variant A | Variant B | Variant C |
+|---|---:|---:|---:|
+| Faithfulness | 0.9667 | 0.9667 | 0.9333 |
+| Answer Relevancy | 0.8097 | 0.8454 | 0.7729 |
+| Context Precision | 0.9825 | 0.9592 | 0.9761 |
+| Context Recall | 1.0000 | 1.0000 | 1.0000 |
+| Overall Average | 0.9397 | **0.9428** | 0.9206 |
+
+The overall average is calculated as the equally weighted mean of the four

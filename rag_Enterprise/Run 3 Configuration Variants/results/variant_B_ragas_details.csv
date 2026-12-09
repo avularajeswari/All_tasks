@@ -1,0 +1,31 @@
+variant,question,faithfulness,answer_relevancy,context_precision,context_recall,evaluation_time_seconds
+B,What time must employees report to work?,1.0,0.9713012103860301,0.99999999998,1.0,282.89
+B,What are the standard working hours?,1.0,0.7609081769329399,0.9999999999666667,1.0,240.58
+B,How long is the lunch break?,1.0,1.0,0.999999999975,1.0,253.07
+B,When is an employee considered late?,1.0,0.9673213786442957,0.8666666666377778,1.0,290.79
+B,Who should employees inform about an absence?,1.0,0.8301332810543195,0.8041666666465626,1.0,281.73
+B,How must employees record attendance?,1.0,0.9635796041683435,0.999999999975,1.0,237.78
+B,What happens after three late arrivals in one month?,1.0,0.9090012140202227,0.8333333332916666,1.0,249.33
+B,When must remote employees be available?,1.0,0.7396812952791701,0.999999999975,1.0,262.08
+B,Can employees leave early without approval?,1.0,0.7813018769328056,0.999999999975,1.0,262.69
+B,Which department maintains attendance records?,1.0,0.43332641716061465,0.999999999975,1.0,211.92
+B,How many casual leave days do full-time employees receive annually?,1.0,0.97350898260068,0.94999999997625,1.0,260.39
+B,How many sick leave days are provided annually?,1.0,0.9373874877586518,0.99999999998,1.0,247.83
+B,How many earned leave days are provided annually?,1.0,0.9274938099005815,0.99999999998,1.0,222.65
+B,How early should casual leave normally be requested?,1.0,0.6885413944596089,0.8041666666465626,1.0,249.46
+B,Who should employees inform when taking sick leave?,1.0,0.8052871731362771,0.94999999997625,1.0,252.99
+B,When may medical documentation be requested?,0.0,0.3437454228781531,0.999999999975,1.0,213.88
+B,Who approves earned leave?,1.0,0.6703832733462989,0.999999999975,1.0,183.84
+B,How many earned leave days can be carried forward?,1.0,0.8826529104094681,0.9166666666361111,1.0,273.51
+B,Where should employees submit leave requests?,1.0,0.7544886115133936,0.99999999998,1.0,253.41
+B,Are public holidays included in annual leave?,1.0,0.9731058830218873,0.9999999999,1.0,228.38
+B,When are employee salaries paid?,1.0,0.9396788943329317,0.99999999998,1.0,239.47
+B,How are salaries transferred to employees?,1.0,0.985482319335843,0.99999999995,1.0,265.91
+B,Where can employees access salary slips?,1.0,0.8122134433623343,0.99999999998,1.0,236.24
+B,Who should employees contact for salary-related questions?,1.0,0.8973682687883049,0.99999999998,1.0,210.91
+B,What deductions are made from salaries?,1.0,0.7776353683277865,0.6999999999766667,1.0,239.08
+B,Are employees eligible for an annual salary review?,1.0,1.0000000000000002,0.94999999997625,1.0,279.51
+B,What determines salary revisions?,1.0,0.9081640730054014,0.999999999975,1.0,280.42
+B,How is the first salary of a new employee determined?,1.0,0.9231440987324586,0.99999999998,1.0,307.27
+B,What should employees do if they change bank accounts?,1.0,0.9349663553467166,0.99999999998,1.0,287.66
+B,Is employee salary information confidential?,1.0,0.8700283728570829,0.99999999995,1.0,164.78

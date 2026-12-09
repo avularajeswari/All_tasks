@@ -1,0 +1,31 @@
+question_number,question,response_time_seconds,estimated_cost_usd
+1,What time must employees report to work?,78.1618,0.0
+2,What are the standard working hours?,13.0445,0.0
+3,How long is the lunch break?,10.4066,0.0
+4,When is an employee considered late?,23.0053,0.0
+5,Who should employees inform about an absence?,32.3879,0.0
+6,How must employees record attendance?,47.2095,0.0
+7,What happens after three late arrivals in one month?,32.4566,0.0
+8,When must remote employees be available?,34.7829,0.0
+9,Can employees leave early without approval?,31.4036,0.0
+10,Which department maintains attendance records?,32.2582,0.0
+11,How many casual leave days do full-time employees receive annually?,34.6302,0.0
+12,How many sick leave days are provided annually?,34.4632,0.0
+13,How many earned leave days are provided annually?,9.0274,0.0
+14,How early should casual leave normally be requested?,20.3953,0.0
+15,Who should employees inform when taking sick leave?,29.6904,0.0
+16,When may medical documentation be requested?,10.4774,0.0
+17,Who approves earned leave?,15.6414,0.0
+18,How many earned leave days can be carried forward?,12.2497,0.0
+19,Where should employees submit leave requests?,22.7982,0.0
+20,Are public holidays included in annual leave?,31.3781,0.0
+21,When are employee salaries paid?,45.9393,0.0
+22,How are salaries transferred to employees?,45.2836,0.0
+23,Where can employees access salary slips?,33.4998,0.0
+24,Who should employees contact for salary-related questions?,15.1445,0.0
+25,What deductions are made from salaries?,32.2308,0.0
+26,Are employees eligible for an annual salary review?,26.3682,0.0
+27,What determines salary revisions?,30.5445,0.0
+28,How is the first salary of a new employee determined?,51.0501,0.0
+29,What should employees do if they change bank accounts?,32.452,0.0
+30,Is employee salary information confidential?,18.9113,0.0
