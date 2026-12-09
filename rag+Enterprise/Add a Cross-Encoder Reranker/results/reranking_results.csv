@@ -1,0 +1,11 @@
+question,correct_chunk_id,rank_before,rank_after,in_final_top5,final_top5_rank,extra_latency_ms
+What is advanced document retrieval?,chunk_001,1,1,True,1,588.07
+What is hybrid retrieval?,chunk_002,4,1,True,1,853.04
+What is Mean Reciprocal Rank?,chunk_003,1,1,True,1,692.52
+What is a Cross-Encoder?,chunk_004,2,2,True,2,627.1
+How does a Cross-Encoder produce relevance scores?,chunk_005,4,1,True,1,670.54
+What is a Bi-Encoder?,chunk_006,2,1,True,1,774.72
+Why are Bi-Encoders efficient?,chunk_007,6,5,True,5,573.16
+What is OCR?,chunk_008,4,1,True,1,389.69
+What improves retrieval quality?,chunk_009,1,1,True,1,326.93
+What are the steps in an end-to-end RAG workflow?,chunk_011,2,3,True,3,357.8

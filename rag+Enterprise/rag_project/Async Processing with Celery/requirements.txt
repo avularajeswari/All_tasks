@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn
+celery[redis]
+python-multipart
+pymupdf
+python-docx
+openpyxl
+sentence-transformers
+numpy

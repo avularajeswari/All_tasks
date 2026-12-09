@@ -1,0 +1,65 @@
+# Advanced Document Retrieval
+
+Document retrieval is an important component of a Retrieval-Augmented Generation system. It identifies relevant information from a collection of documents based on a user's query.
+
+A retrieval system can use keyword-based methods, semantic search, or hybrid search. Keyword-based retrieval identifies matching terms, while semantic retrieval identifies similar meanings.
+
+Hybrid retrieval combines both methods to improve the quality of search results. It can use BM25 scores and vector similarity scores to calculate a combined relevance score.
+
+# Information Retrieval Evaluation
+
+Information retrieval evaluation measures how effectively a search system finds relevant documents.
+
+Precision measures the proportion of retrieved documents that are relevant. Recall measures the proportion of all relevant documents that are successfully retrieved.
+
+Mean Reciprocal Rank evaluates the position of the first relevant result. A higher reciprocal rank indicates that a relevant result appears closer to the beginning of the search results.
+
+Average rank can also be used to measure the position of a known correct chunk across multiple questions. A lower average rank indicates better ranking performance.
+
+# Cross-Encoder Model Applications
+
+Cross-Encoder models are used to evaluate the relevance of two text inputs together. In information retrieval, the two inputs are usually a search query and a candidate document.
+
+The model processes both inputs jointly and produces a relevance score. Higher scores indicate stronger predicted relevance.
+
+Cross-Encoders are useful for reranking candidate documents returned by an initial retrieval system. They are generally more computationally expensive than Bi-Encoder models because each query-document pair must be evaluated.
+
+# Bi-Encoder Models
+
+Bi-Encoder models independently encode queries and documents into numerical embeddings. These embeddings can be compared using cosine similarity or other similarity measures.
+
+Document embeddings can be generated in advance and stored in a vector database. When a user submits a query, the system generates its embedding and searches for similar document vectors.
+
+This approach is efficient for large document collections because document embeddings do not need to be recalculated for every query.
+
+# Document Loading and Text Extraction
+
+Document loading is the first step in many RAG applications. It reads files from a document collection and prepares their contents for further processing.
+
+Digital PDFs can be processed using PyMuPDF. Word documents can be read using python-docx. Excel spreadsheets can be processed using pandas, and HTML pages can be parsed using BeautifulSoup.
+
+Scanned PDF documents may require Optical Character Recognition. OCR converts text present in document images into machine-readable text.
+
+After extraction, the text is cleaned and prepared for chunking.
+
+# Improving Retrieval Quality
+
+Retrieval quality depends on document quality, chunk size, embedding models, search algorithms, and query formulation.
+
+A suitable chunk size helps preserve useful context while keeping retrieved information focused. Chunk overlap can reduce the loss of information at chunk boundaries.
+
+Hybrid search can improve candidate retrieval by combining keyword and semantic matching. Reranking can then improve the ordering of the candidate chunks.
+
+The quality of a retrieval pipeline should be evaluated using multiple questions and relevant ground-truth documents.
+
+# End-to-End RAG Workflow
+
+An end-to-end RAG workflow starts by collecting documents from different sources. The system extracts text, cleans the content, and divides it into chunks.
+
+An embedding model converts each chunk into a numerical representation. The resulting embeddings are stored in a vector database.
+
+When a user asks a question, the retrieval system searches for relevant chunks. Hybrid search combines keyword and vector-based retrieval.
+
+A Cross-Encoder evaluates the retrieved chunks and reorders them according to relevance. The system selects the top five chunks and provides them as context to a large language model.
+
+The language model uses the retrieved context to generate a response. This workflow helps produce answers grounded in the available documents.

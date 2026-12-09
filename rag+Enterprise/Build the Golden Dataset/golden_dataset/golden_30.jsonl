@@ -1,0 +1,30 @@
+{"question":"What is RAG?","ground_truth":"RAG combines information retrieval with text generation.","source":"sample.pdf","page":1}
+{"question":"What is BM25?","ground_truth":"BM25 is a keyword-based information retrieval algorithm.","source":"sample.pdf","page":1}
+{"question":"What is quantum computing?","ground_truth":"I don't know","source":"sample.pdf","page":null}
+{"question":"What is Asha's department?","ground_truth":"IT","source":"csv_data/employees.csv","page":null}
+{"question":"How many years of experience does Vikram have?","ground_truth":"5 years","source":"csv_data/employees.csv","page":null}
+{"question":"Which city does Meena work in?","ground_truth":"Bangalore","source":"csv_data/employees.csv","page":null}
+{"question":"What is Karthik's experience?","ground_truth":"6 years","source":"csv_data/employees.csv","page":null}
+{"question":"Which employees work in Hyderabad?","ground_truth":"Asha, Karthik, Divya","source":"csv_data/employees.csv","page":null}
+{"question":"How many employees work in Finance?","ground_truth":"2","source":"csv_data/employees.csv","page":null}
+{"question":"Who has the highest experience?","ground_truth":"Arjun","source":"csv_data/employees.csv","page":null}
+{"question":"Which department does Rahul work in?","ground_truth":"Sales","source":"csv_data/employees.csv","page":null}
+{"question":"What is Ravi's department?","ground_truth":"IT","source":"sql_data/employees.db:employees","page":null}
+{"question":"What is Priya's salary?","ground_truth":"40000","source":"sql_data/employees.db:employees","page":null}
+{"question":"How many employees work in IT?","ground_truth":"2","source":"sql_data/employees.db:employees","page":null}
+{"question":"Who has the highest salary?","ground_truth":"Rahul","source":"sql_data/employees.db:employees","page":null}
+{"question":"Which employees work in Hyderabad?","ground_truth":"Ravi, Sneha, Rahul","source":"sql_data/employees.db:employees","page":null}
+{"question":"What is the total salary of HR employees?","ground_truth":"82000","source":"sql_data/employees.db:employees","page":null}
+{"question":"Which departments have the most employees?","ground_truth":"IT, HR, Finance, and Sales, with 2 employees each","source":"sql_data/employees.db:employees","page":null}
+{"question":"What examples of tasks can AI systems perform?","ground_truth":"Understanding language, recognizing images, making recommendations, and solving problems.","source":"sample.pdf","page":1}
+{"question":"What are LLMs used for?","ground_truth":"Summarization, question answering, translation, and chat applications.","source":"sample.pdf","page":1}
+{"question":"Why should important LLM answers be checked?","ground_truth":"Because an LLM may sometimes produce incorrect information.","source":"sample.pdf","page":1}
+{"question":"What happens after text is extracted in a basic RAG pipeline?","ground_truth":"The text is split into smaller chunks.","source":"sample.pdf","page":1}
+{"question":"What is the purpose of creating embeddings in RAG?","ground_truth":"To convert text into numerical representations that can be stored and used for semantic retrieval.","source":"sample.pdf","page":1}
+{"question":"When is BM25 useful?","ground_truth":"BM25 is useful when exact words and technical terms matter.","source":"sample.pdf","page":1}
+{"question":"What does a retrieval system do before using a reranker?","ground_truth":"It collects candidate passages using BM25 or vector search.","source":"sample.pdf","page":1}
+{"question":"How can a RAG application use Ollama?","ground_truth":"It can use an Ollama-hosted model to generate answers and an embedding model to convert text into vectors.","source":"sample.pdf","page":1}
+{"question":"In which year was Artificial Intelligence first invented, according to the PDF?","ground_truth":"I don't know","source":"sample.pdf","page":null}
+{"question":"Which company developed Ollama, according to the PDF?","ground_truth":"I don't know","source":"sample.pdf","page":null}
+{"question":"What is the exact vector dimension used for embeddings in the PDF?","ground_truth":"I don't know","source":"sample.pdf","page":null}
+{"question":"Which specific vector database is recommended in the PDF?","ground_truth":"I don't know","source":"sample.pdf","page":null}

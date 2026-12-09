@@ -1,0 +1,41 @@
+C:\Users\ADMIN\AppData\Local\Programs\Python\Python313\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 1395.92it/s]
+Total chunks: 8
+
+Question: What are the main topics in the document?
+Answer: I cannot find the answer to the question "What are the main topics in the document?" in the provided context. The context only discusses the RAG (Retrieval-Augmentation-Generation) pipeline, its components, and its applications, but does not mention the main topics in a document.
+
+Question: What are the important definitions?
+Answer: Based on the context, the important definitions are:
+
+1. Retrieval-Augmented Generation (RAG): a technique that combines information retrieval with text generation.
+2. BM25: a keyword-based information retrieval algorithm that ranks documents by considering how often query terms appear in documents.
+3. Embeddings: numerical representations of text, where text with similar meanings is represented by vectors that are close to one another in the embedding space.
+4. Reranker: a model or method that reorders initially retrieved passages according to how relevant they are to a specific question.
+5. Ollama: not explicitly defined in the context, but mentioned as a role in a local RAG application (no further information is provided).
+
+Question: What are the key points?
+Answer: Based on the context, the key points of RAG (Retrieval-Augmented Generation) are:
+
+1. RAG combines information retrieval with text generation.
+2. It searches a collection of documents to retrieve relevant passages for a user's question.
+3. The quality of the final answer depends on the relevance of the retrieved passages, the rarity of terms, and the document length.
+4. A basic RAG pipeline has five steps: loading documents, extracting text, splitting text into chunks, creating embeddings, and retrieving relevant chunks.
+5. RAG uses keyword search, vector search, and reranking to improve the quality of the final answer.
+
+Note that the context does not provide a comprehensive list of key points, but rather highlights the main components and steps involved in RAG.
+
+Question: What examples are provided?
+Answer: The examples provided are:
+
+1. Understanding language
+2. Recognizing images
+3. Making recommendations
+4. Solving problems
+
+These are examples of tasks that usually require human intelligence, which are also the focus of Artificial Intelligence (AI) in general.
+
+Question: What is the main conclusion?
+Answer: I cannot find the answer to the question "What is the main conclusion?" in the provided context.

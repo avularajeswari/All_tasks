@@ -1,0 +1,12 @@
+
+leave_id,employee_id,leave_type,start_date,end_date,days,status
+1,101,Casual Leave,2026-01-10,2026-01-11,2,Approved
+2,102,Sick Leave,2026-01-15,2026-01-15,1,Approved
+3,103,Annual Leave,2026-02-01,2026-02-05,5,Pending
+4,104,Casual Leave,2026-02-10,2026-02-10,1,Approved
+5,105,Sick Leave,2026-02-12,2026-02-13,2,Rejected
+6,106,Annual Leave,2026-03-01,2026-03-03,3,Approved
+7,107,Casual Leave,2026-03-10,2026-03-11,2,Approved
+8,108,Sick Leave,2026-03-15,2026-03-15,1,Pending
+9,109,Annual Leave,2026-04-01,2026-04-07,7,Approved
+10,110,Casual Leave,2026-04-12,2026-04-12,1,Approved

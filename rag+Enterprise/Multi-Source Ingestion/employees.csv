@@ -1,0 +1,12 @@
+
+employee_id,name,department,designation,email,joining_date
+101,Ravi,HR,Senior Developer,ravi@example.com,2022-01-15
+102,Sita,HR,HR Manager,sita@example.com,2021-03-10
+103,Kiran,Finance,Accountant,kiran@example.com,2023-06-20
+104,Anjali,IT,Tester,anjali@example.com,2022-09-12
+105,Arun,Sales,Sales Executive,arun@example.com,2024-02-01
+106,Priya,HR,Recruiter,priya@example.com,2023-01-05
+107,Rahul,IT,Team Lead,rahul@example.com,2020-11-18
+108,Meena,Finance,Analyst,meena@example.com,2021-07-25
+109,Vijay,Sales,Manager,vijay@example.com,2019-04-14
+110,Divya,IT,Developer,divya@example.com,2024-05-22

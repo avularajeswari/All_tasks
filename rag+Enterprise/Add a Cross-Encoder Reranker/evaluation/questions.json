@@ -1,0 +1,43 @@
+
+[
+  {
+    "question": "What is advanced document retrieval?",
+    "correct_chunk_id": "chunk_001"
+  },
+  {
+    "question": "What is hybrid retrieval?",
+    "correct_chunk_id": "chunk_002"
+  },
+  {
+    "question": "What is Mean Reciprocal Rank?",
+    "correct_chunk_id": "chunk_003"
+  },
+  {
+    "question": "What is a Cross-Encoder?",
+    "correct_chunk_id": "chunk_004"
+  },
+  {
+    "question": "How does a Cross-Encoder produce relevance scores?",
+    "correct_chunk_id": "chunk_005"
+  },
+  {
+    "question": "What is a Bi-Encoder?",
+    "correct_chunk_id": "chunk_006"
+  },
+  {
+    "question": "Why are Bi-Encoders efficient?",
+    "correct_chunk_id": "chunk_007"
+  },
+  {
+    "question": "What is OCR?",
+    "correct_chunk_id": "chunk_008"
+  },
+  {
+    "question": "What improves retrieval quality?",
+    "correct_chunk_id": "chunk_009"
+  },
+  {
+    "question": "What are the steps in an end-to-end RAG workflow?",
+    "correct_chunk_id": "chunk_011"
+  }
+]

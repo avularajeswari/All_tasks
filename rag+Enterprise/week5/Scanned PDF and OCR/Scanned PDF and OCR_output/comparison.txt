@@ -1,0 +1,22 @@
+ORIGINAL TEXT:
+This is a sample scanned PDF document. This document is created for OCR testing.
+
+OCR EXTRACTED TEXT:
+PDF OCR PROJECT
+
+Hello! Welcome to Python Programming.
+This is a scanned PDF sample.
+
+OCR means Optical Character Recognition.
+Python Libraries:
+
+PyMuPDF
+
+pdf2image
+
+pytesseract
+
+Thank You!
+
+
+WORD SIMILARITY: 30.00%

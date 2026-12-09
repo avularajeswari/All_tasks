@@ -1,0 +1,16 @@
+{
+    "source": "company_policy.pdf",
+    "page": 1,
+    "text": "ABC Company – Employee and Leave Information \nCompany Overview \nABC Company is a sample organization created for document-parsing practice. \nAbout Our Employees \nThe company has employees working across different departments. \nDepartments \nThe main departments include Sales, IT, and Human Resources. \nEmployee Compensation \nThe following table contains sample employee names, departments, and salaries. \nName \nDepartment \nSalary \nArun \nSales \n30000 \nRavi \nIT \n40000 \nPriya \nHR \n35000 \nWorkplace Information \nEmployees work from different office locations and perform different roles. \nLeave Policy \nEmployees can request casual, sick, or earned leave. \nLeave Records \nThe following table contains sample leave information for employees. \nName \nLeave Type \nDays \nArun \nCasual \n2 \nRavi \nSick \n3 \nPriya \nEarned \n1 \nDocument Summary \nThis document contains eight headings and two tables for practicing DOCX parsing. \n",
+    "headings": [
+        "ABC Company – Employee and Leave Information",
+        "Company Overview",
+        "About Our Employees",
+        "Departments",
+        "Employee Compensation",
+        "Workplace Information",
+        "Leave Policy",
+        "Leave Records",
+        "Document Summary"
+    ]
+}

@@ -1,0 +1,7 @@
+credentials.json
+connector/credentials.json
+token.json
+connector/token.json
+.env
+__pycache__/
+*.pyc

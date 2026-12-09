@@ -1,0 +1,15 @@
+PDF OCR PROJECT
+
+Hello! Welcome to Python Programming.
+This is a scanned PDF sample.
+
+OCR means Optical Character Recognition.
+Python Libraries:
+
+PyMuPDF
+
+pdf2image
+
+pytesseract
+
+Thank You!

@@ -1,0 +1,11 @@
+PDF OCR Project
+
+Hello! Welcome to Python Programming.
+
+This is a sample document for testing OCR (Optical Character Recognition).
+
+OCR helps extract text from scanned PDF documents.
+
+We are using PyMuPDF, pdf2image and pytesseract libraries.
+
+Thank you.

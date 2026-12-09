@@ -1,0 +1,6 @@
+pymupdf
+pandas
+langchain-text-splitters
+pdf2image
+pytesseract
+Pillow
