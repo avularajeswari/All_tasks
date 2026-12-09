@@ -1,0 +1,118 @@
+## HR-204: Employee Leave Policy
+Employees receive 20 paid leaves annually. Employees must submit leave requests to their reporting manager for approval. Emergency leave can be requested through the HR portal.
+
+## HR-205: Work From Home Policy
+Employees can work remotely up to two days per week with manager approval. Employees must remain available during official working hours.
+
+## HR-206: Employee Attendance Policy
+Employees must maintain regular attendance. Office working hours are 9 AM to 6 PM. Late arrivals must be reported to the reporting manager.
+
+## IT-101: Password Security Policy
+Employees must create strong passwords containing uppercase letters, lowercase letters, numbers and special characters. Passwords must be changed every 90 days.
+
+## IT-102: Laptop Usage Policy
+Company laptops must be used primarily for official business purposes. Employees must protect company devices from unauthorized access.
+
+## IT-103: Data Backup Policy
+Important company data must be backed up regularly. Employees should store business documents in approved cloud storage.
+
+## FIN-305: Travel Reimbursement Policy
+Employees can claim approved business travel expenses. Travel reimbursement requests must include receipts and manager approval.
+
+## FIN-306: Salary Processing Policy
+Employee salaries are processed monthly. Salary payments are transferred directly to registered employee bank accounts.
+
+## HR-207: Employee Resignation Policy
+Employees must submit their resignation through the HR department. The standard notice period is 30 days unless otherwise specified in the employment agreement.
+
+## SEC-401: Information Security Policy
+Employees must not share confidential company information with unauthorized individuals. Security incidents must be reported immediately to the IT security team.
+## HR-208 Employee Training Policy
+Employees must complete mandatory training programs assigned by the HR department. Training completion records are maintained by HR. Managers are responsible for ensuring their team members complete required courses.
+
+## HR-209 Employee Promotion Policy
+Employee promotions are based on performance, experience, skills, and available positions. Managers must submit promotion recommendations to HR for approval.
+
+## HR-210 Employee Grievance Policy
+Employees can submit workplace complaints to the HR department through the employee portal. HR must review complaints and maintain confidentiality throughout the process.
+
+## HR-211 Employee Benefits Policy
+Eligible employees receive health insurance, paid holidays, and retirement benefits according to company guidelines. HR provides details about benefit enrollment.
+
+## HR-212 Employee Onboarding Policy
+New employees must complete onboarding within their first five working days. The HR team provides company policies, workplace guidelines, and required documentation.
+
+## HR-213 Employee Remote Equipment Policy
+Employees working remotely must use company-approved equipment. Any damaged or lost equipment must be reported to the IT department immediately.
+
+## HR-214 Employee Overtime Policy
+Employees must obtain manager approval before working overtime. Approved overtime hours must be recorded in the employee attendance system.
+
+## HR-215 Employee Performance Review Policy
+Employee performance reviews are conducted every six months. Managers evaluate productivity, teamwork, communication, and achievement of assigned goals.
+
+## HR-216 Employee Transfer Policy
+Employees requesting an internal department transfer must submit a request to HR. Transfers require approval from the current and receiving department managers.
+
+## HR-217 Employee Exit Interview Policy
+Employees leaving the organization must participate in an exit interview with HR. Feedback is recorded to help improve workplace policies.
+
+## IT-104 Email Security Policy
+Employees must avoid opening suspicious email attachments or clicking unknown links. Phishing emails must be reported to the IT security team.
+
+## IT-105 Software Installation Policy
+Only software approved by the IT department may be installed on company computers. Employees must submit software installation requests for approval.
+
+## IT-106 Network Access Policy
+Employees may access company networks using authorized accounts only. Sharing network credentials with unauthorized individuals is prohibited.
+
+## IT-107 Mobile Device Security Policy
+Employees accessing company data through mobile devices must enable device passwords and security updates. Lost devices must be reported to IT immediately.
+
+## IT-108 System Maintenance Policy
+The IT department performs scheduled system maintenance to maintain infrastructure reliability. Employees receive advance notification when maintenance affects business operations.
+
+## IT-109 Cloud Storage Policy
+Company documents must be stored in approved cloud storage services. Employees must not upload confidential information to personal cloud accounts.
+
+## IT-110 Software Update Policy
+Employees must install security updates released by the IT department. Critical updates must be completed as soon as possible to protect company systems.
+
+## IT-111 Database Access Policy
+Database access is granted according to job responsibilities. Employees must request authorization before accessing restricted database records.
+
+## IT-112 Incident Recovery Policy
+The IT department must follow documented recovery procedures after system failures. Recovery activities and service restoration details must be recorded.
+
+## IT-113 Hardware Replacement Policy
+Employees requesting replacement computers or accessories must submit a support ticket. The IT department evaluates equipment condition before approving replacement.
+
+## FIN-307 Expense Approval Policy
+Business expenses must be submitted with supporting receipts. Department managers must approve expense claims before finance processes reimbursement.
+
+## FIN-308 Purchase Order Policy
+All company purchases must have an approved purchase order before the supplier receives the order. Finance maintains purchase order records.
+
+## FIN-309 Vendor Payment Policy
+Vendor invoices are reviewed by the finance department before payment. Payments require verification of invoice details and purchase approvals.
+
+## FIN-310 Budget Management Policy
+Department managers must prepare annual budgets and monitor spending against approved limits. Significant budget changes require finance approval.
+
+## FIN-311 Financial Audit Policy
+The finance department maintains transaction records for internal and external audits. Supporting financial documents must be available when requested.
+
+## FIN-312 Petty Cash Policy
+Petty cash may be used for approved small business expenses. Employees must submit receipts and expense details to the finance department.
+
+## FIN-313 Invoice Processing Policy
+Supplier invoices must include invoice numbers, payment details, and descriptions of supplied goods or services. Incomplete invoices are returned for correction.
+
+## FIN-314 Tax Documentation Policy
+Employees and finance staff must maintain accurate tax-related documents. Required tax records must be submitted within the deadlines communicated by finance.
+
+## SEC-402 Data Classification Policy
+Company information must be classified as public, internal, confidential, or restricted. Employees must handle documents according to their assigned classification.
+
+## SEC-403 Access Control Policy
+Access to confidential company resources must be limited to authorized employees. Managers must request access changes when employee responsibilities change.
