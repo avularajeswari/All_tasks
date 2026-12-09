@@ -1,0 +1,19 @@
+Python
+
+PyMuPDF
+
+EasyOCR
+
+python-docx
+
+Pandas
+
+OpenPyXL
+
+FastAPI
+
+Uvicorn
+
+SHA-256
+
+Python Queue and Threading
