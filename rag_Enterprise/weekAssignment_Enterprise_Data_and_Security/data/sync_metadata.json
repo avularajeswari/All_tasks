@@ -1,0 +1,12 @@
+{
+    "drive_001": {
+        "name": "employee_policy.txt",
+        "last_synced_at": "2026-12-09T12:41:54.161383+00:00",
+        "status": "synced"
+    },
+    "drive_002": {
+        "name": "hr_salary_policy.txt",
+        "last_synced_at": "2026-12-09T12:41:54.161519+00:00",
+        "status": "synced"
+    }
+}
