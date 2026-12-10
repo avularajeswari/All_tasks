@@ -1,0 +1,12 @@
+# Employee Policy
+
+1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines.
+9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department.

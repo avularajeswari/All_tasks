@@ -1,0 +1,5 @@
+
+Experiment,Configuration,Changes,Results,Decision
+1,Config A,"BM25 + FAISS retrieval; chunk size 256; top_k 5","Faithfulness 0.70; Answer Relevancy 0.6786; Context Precision 0.8632; Context Recall 1.00","Baseline configuration"
+2,Config B,"BM25 + FAISS retrieval; chunk size 512; top_k 5","Faithfulness 0.80; Answer Relevancy 0.7136; Context Precision 0.9407; Context Recall 1.00","Selected as stronger initial configuration"
+3,Cross-Encoder Improvement,"Added Cross-Encoder reranking to BM25 + FAISS candidate retrieval","Successfully processed all 15 questions; Question 7 salary-policy information ranked first","Improved retrieval ordering for Question 7; full RAGAS comparison pending"

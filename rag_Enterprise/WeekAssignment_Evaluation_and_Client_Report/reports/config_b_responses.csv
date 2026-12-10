@@ -1,0 +1,291 @@
+question,ground_truth,answer,contexts,source_document,is_answerable
+What are the daily working hours for employees?,Employees must work 8 hours per day.,"According to the context, the standard working hours are 9:00 AM to 5:00 PM, which implies that the daily working hours for employees are 8 hours, from 9:00 AM to 5:00 PM.","1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",employee_policy.txt,true
+What are the standard working hours?,Standard working hours are 9:00 AM to 5:00 PM.,The standard working hours are 9:00 AM to 5:00 PM.,"1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",employee_policy.txt,true
+How should employees protect company information?,Employees must protect confidential company information.,"According to point 6 in the context, employees must protect confidential company information.","1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year.",employee_policy.txt,true
+To whom should employees report security incidents?,Employees must report security incidents to the IT department.,"According to the context, employees must report security incidents to the IT department.","9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave.",employee_policy.txt,true
+How frequently are employee salaries paid?,Employee salaries are paid monthly.,"According to the context, employee salaries are paid monthly.","1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || # Employee Policy || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave.",hr_salary_policy.txt,true
+When are salary payments processed?,Salary payments are processed on the last working day of each month.,Salary payments are processed on the last working day of each month.,"1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || # HR Salary Policy || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines.",hr_salary_policy.txt,true
+How do employees receive their salaries?,Employees receive their salary through direct bank transfer.,"According to the context, employees receive their salaries through direct bank transfer.","1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave.",hr_salary_policy.txt,true
+When do employees receive their salary slips?,Employees receive a salary slip every month.,"According to the context, employees receive their salary slips every month.","1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || # HR Salary Policy",hr_salary_policy.txt,true
+How many casual leave days are provided annually?,Employees receive 12 days of casual leave per calendar year.,"According to the context, employees receive 12 days of casual leave per calendar year.","1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || # Leave Policy || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",leave_policy.txt,true
+How many sick leave days are provided annually?,Employees receive 12 days of sick leave per calendar year.,"According to the context, employees receive 12 days of sick leave per calendar year.","1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || # Leave Policy || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",leave_policy.txt,true
+How many days in advance must planned leave be requested?,Employees must submit planned leave requests at least 3 days in advance.,"According to the context, employees must submit planned leave requests at least 3 days in advance.","1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || # Leave Policy || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",leave_policy.txt,true
+Can unused casual leave be carried forward?,No. Unused casual leave cannot be carried forward to the next calendar year.,"Yes, unused casual leave cannot be carried forward to the next calendar year.","1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || # Leave Policy || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",leave_policy.txt,true
+How many days of parental leave are provided?,The provided documents do not specify parental leave entitlement.,I cannot find this information in the provided documents.,"1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || # Leave Policy || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department.",NONE,false
+Does the company allow employees to work from home?,The provided documents do not specify a work-from-home policy.,I cannot find this information in the provided documents.,"1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 7. Employees may be asked to submit a medical certificate for sick leave exceeding 3 consecutive working days.
+8. Employees must check their available leave balance before applying.
+9. Leave requests must be submitted through the company's HR system.
+10. Public holidays are separate from casual and sick leave. || 8. Applicable deductions are made according to company policy and legal requirements.
+9. Employees receive a salary slip every month.
+10. Salary discrepancies must be reported to the HR department. || 9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization.",NONE,false
+What is the annual employee performance bonus amount?,The provided documents do not specify an annual performance bonus amount.,I cannot find this information in the provided documents.,"1. Employee salaries are paid monthly.
+2. Salary payments are processed on the last working day of each month.
+3. Employees receive their salary through direct bank transfer.
+4. Salary revisions are based on employee performance and company policy.
+5. Employees can contact the HR department for salary-related questions.
+6. Salary information is confidential.
+7. Employees must not share another employee's salary details without authorization. || # Employee Policy || 1. Employees must work 8 hours per day.
+2. Standard working hours are 9:00 AM to 5:00 PM.
+3. Employees must maintain professional behavior in the workplace.
+4. Employees must use their official company email for business communication.
+5. Employees must inform their manager before taking planned leave.
+6. Employees must protect confidential company information.
+7. Employees must not share employee records with unauthorized people.
+8. Employees must follow company security guidelines. || 9. New employees must complete the onboarding process.
+10. Employees must report security incidents to the IT department. || 1. Employees receive 12 days of casual leave per calendar year.
+2. Employees receive 12 days of sick leave per calendar year.
+3. Employees must submit planned leave requests at least 3 days in advance.
+4. Emergency sick leave must be communicated to the manager as soon as possible.
+5. Leave approval depends on manager authorization.
+6. Unused casual leave cannot be carried forward to the next calendar year.",NONE,false
