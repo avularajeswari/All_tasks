@@ -1,0 +1,9 @@
+question,failure_type,reason,proposed_fix
+"When may medical documentation be requested?","Evaluation issue","Answer and retrieved context match the expected answer, but faithfulness score is 0.0. Investigate evaluator output.","Check RAGAS evaluation and faithfulness scoring."
+"Which department maintains attendance records?","Retrieval noise","Correct answer and evidence are retrieved, with unrelated context also present.","Improve retrieval filtering."
+"What deductions are made from salaries?","Retrieval noise","Correct salary information is retrieved, but unrelated leave and attendance context is included.","Improve retrieval filtering."
+"How early should casual leave normally be requested?","Retrieval noise","Correct evidence is retrieved with unrelated policy context.","Improve retrieval filtering."
+"Who should employees inform about an absence?","Retrieval noise","Correct evidence is retrieved, but unrelated salary and leave information is included.","Improve retrieval filtering."
+"Who approves earned leave?","Retrieval noise","Correct evidence is retrieved with duplicate and unrelated context.","Improve retrieval filtering."
+"When must remote employees be available?","Retrieval noise","Correct evidence is retrieved, but unrelated policy context is included.","Improve retrieval filtering."
+"What happens after three late arrivals in one month?","Retrieval noise","Correct evidence is retrieved, but unrelated context is included.","Improve retrieval filtering."

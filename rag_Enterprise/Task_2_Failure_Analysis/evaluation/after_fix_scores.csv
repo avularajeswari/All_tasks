@@ -1,0 +1,9 @@
+variant,question,faithfulness,answer_relevancy,context_precision,context_recall,response_time_seconds,estimated_cost_usd
+B_task2_fixed,When may medical documentation be requested?,0.0,0.3091880625136586,0.9999999999666667,1.0,99.4823,0.0
+B_task2_fixed,Which department maintains attendance records?,1.0,0.25743013264908904,0.9999999999666667,1.0,53.2699,0.0
+B_task2_fixed,What deductions are made from salaries?,1.0,0.8429192993286154,0.9999999999,1.0,34.01,0.0
+B_task2_fixed,How early should casual leave normally be requested?,1.0,0.410265121509391,0.8333333332916666,1.0,33.8542,0.0
+B_task2_fixed,Who should employees inform about an absence?,1.0,0.8218790593953196,0.8333333332916666,1.0,32.9197,0.0
+B_task2_fixed,Who approves earned leave?,1.0,0.48864353579219433,0.9999999999666667,1.0,22.42,0.0
+B_task2_fixed,When must remote employees be available?,1.0,0.7396812952791701,0.9999999999666667,1.0,32.2247,0.0
+B_task2_fixed,What happens after three late arrivals in one month?,1.0,0.9090012140202227,0.8333333332916666,1.0,18.4361,0.0

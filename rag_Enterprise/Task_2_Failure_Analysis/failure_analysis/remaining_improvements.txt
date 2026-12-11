@@ -1,0 +1,9 @@
+﻿Remaining Improvements
+
+1. Improve the generation prompt to produce more direct and concise answers.
+2. Investigate the medical documentation question because its faithfulness score is zero despite relevant information being retrieved.
+3. Experiment with different chunk sizes and top-k retrieval values.
+4. Test a cross-encoder reranker to improve document ranking.
+5. Expand the golden question dataset for broader evaluation.
+6. Review low answer-relevancy questions and improve answer formatting.
+7. Repeat evaluations to check consistency and reliability.
