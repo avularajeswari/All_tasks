@@ -1,0 +1,11 @@
+{
+    "variant": "B",
+    "chunk_size": 512,
+    "chunk_overlap": 80,
+    "retrieval": "hybrid",
+    "reranker": false,
+    "total_questions": 30,
+    "total_time_seconds": 887.2923,
+    "average_time_seconds": 29.5764,
+    "total_estimated_cost_usd": 0.0
+}

@@ -1,0 +1,12 @@
+# Attendance Policy
+
+1. Employees must report to work by 9:00 AM from Monday to Friday.
+2. The standard workday is 9:00 AM to 6:00 PM.
+3. Employees are allowed a 60-minute lunch break.
+4. Employees arriving after 9:15 AM are considered late.
+5. Employees must inform their manager if they expect to be absent.
+6. Employees must record attendance using the company's attendance management system.
+7. Three late arrivals in one month may result in a warning.
+8. Remote employees must remain available during standard working hours.
+9. Employees must obtain manager approval before leaving early.
+10. Attendance records are maintained by the HR department.

@@ -1,0 +1,2 @@
+experiment,questions_evaluated,faithfulness_before,answer_relevancy_before,context_precision_before,context_recall_before,faithfulness_after,answer_relevancy_after,context_precision_after,context_recall_after
+EXP_04,8,0.8750,0.6741,0.8927,1.0000,0.8750,0.5974,0.9375,1.0000
