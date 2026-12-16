@@ -1,0 +1,7 @@
+openai
+redis
+fastapi
+uvicorn
+requests
+pytest
+httpx
