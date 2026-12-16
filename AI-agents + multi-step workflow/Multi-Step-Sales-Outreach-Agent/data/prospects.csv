@@ -1,0 +1,11 @@
+company,contact_name,email,industry,size
+Acme,John Smith,john@acme.com,Technology,Large
+TechNova,Ravi Kumar,ravi@technova.com,IT,Medium
+CloudWorks,Sarah Lee,sarah@cloudworks.com,Software,Large
+DataPro,Anil Kumar,anil@datapro.com,Analytics,Small
+BrightTech,Maria Jones,maria@brighttech.com,Technology,Medium
+InnoSoft,David Brown,david@innosoft.com,Software,Large
+WebSolutions,Priya Sharma,priya@websolutions.com,IT,Small
+SmartSystems,James Wilson,james@smartsystems.com,Technology,Medium
+FutureAI,Neha Reddy,invalid-email,Artificial Intelligence,Large
+GlobalTech,Robert Davis,robert@globaltech.com,IT,Large
