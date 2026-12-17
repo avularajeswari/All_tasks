@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Email Draft</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            min-height: 220px;
+        }
+
+        button {
+            background: #16a34a;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        a {
+            margin-left: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Edit Email Draft</h1>
+
+    <h3>Company: {{ draft.company_name }}</h3>
+
+    <p>
+        Research:
+        {{ draft.research_notes or "No research available." }}
+    </p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <p>{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <form method="POST">
+
+        <label>Reviewer Name</label>
+        <input type="text" name="reviewer"
+               placeholder="Enter reviewer name" required>
+
+        <label>Email Subject</label>
+        <input type="text" name="subject"
+               value="{{ draft.subject }}" required>
+
+        <label>Email Body</label>
+        <textarea name="body" required>{{ draft.body }}</textarea>
+
+        <label>Reason for changes</label>
+        <input type="text" name="reason"
+               placeholder="Explain your edits">
+
+        <button type="submit">
+            Save Changes and Approve
+        </button>
+
+        <a href="{{ url_for('home') }}">
+            Cancel
+        </a>
+
+    </form>
+
+</div>
+
+</body>
+</html>

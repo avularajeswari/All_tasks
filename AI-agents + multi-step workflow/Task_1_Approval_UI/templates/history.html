@@ -1,0 +1,96 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Approval History</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f6f9;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+        }
+
+        .rejected {
+            color: red;
+            font-weight: bold;
+        }
+
+        .approved {
+            color: green;
+            font-weight: bold;
+        }
+
+        a {
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Email Approval History</h1>
+
+    <a href="/">Back to Dashboard</a>
+
+    <table>
+        <tr>
+            <th>Draft ID</th>
+            <th>Company</th>
+            <th>Reviewer</th>
+            <th>Decision</th>
+            <th>Decision Time</th>
+            <th>Reason</th>
+        </tr>
+
+        {% for item in decisions %}
+        <tr>
+            <td>{{ item.draft_id }}</td>
+            <td>{{ item.company_name }}</td>
+            <td>{{ item.reviewer }}</td>
+
+            <td>
+                {% if item.decision == "REJECTED" %}
+                    <span class="rejected">REJECTED</span>
+                {% else %}
+                    <span class="approved">{{ item.decision }}</span>
+                {% endif %}
+            </td>
+
+            <td>{{ item.decision_time }}</td>
+            <td>{{ item.reason or "No reason provided" }}</td>
+        </tr>
+
+        {% else %}
+        <tr>
+            <td colspan="6">No approval decisions recorded yet.</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
+```

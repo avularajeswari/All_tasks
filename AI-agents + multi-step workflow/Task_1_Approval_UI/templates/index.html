@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Email Approval Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #1f2937;
+        }
+
+        .draft-card {
+            background: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .status {
+            color: #b45309;
+            font-weight: bold;
+        }
+
+        .research {
+            background: #f0f4ff;
+            padding: 12px;
+            border-radius: 6px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 7px 0 12px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            min-height: 70px;
+        }
+
+        button, .edit-button {
+            padding: 10px 16px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 4px;
+        }
+
+        .approve {
+            background: #16a34a;
+        }
+
+        .edit {
+            background: #2563eb;
+        }
+
+        .reject {
+            background: #dc2626;
+        }
+
+        .message {
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #dcfce7;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Email Approval Dashboard</h1>
+
+    <p>Review and approve your generated email drafts.</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <div class="message">{{ message }}</div>
+        {% endfor %}
+    {% endwith %}
+
+    <h2>Pending Drafts: {{ drafts|length }}</h2>
+
+    {% for draft in drafts %}
+
+    <div class="draft-card">
+
+        <h2>{{ draft.company_name }}</h2>
+
+        <p class="status">
+            Status: {{ draft.status }}
+        </p>
+
+        <h3>Research Summary</h3>
+
+        <div class="research">
+            {{ draft.research_notes or "No research available." }}
+        </div>
+
+        <h3>Subject</h3>
+        <p>{{ draft.subject }}</p>
+
+        <h3>Email Body</h3>
+        <p style="white-space: pre-wrap;">{{ draft.body }}</p>
+
+        <hr>
+
+        <form action="{{ url_for('approve', draft_id=draft.id) }}"
+              method="POST">
+
+            <label>Reviewer Name</label>
+            <input type="text" name="reviewer"
+                   placeholder="Enter reviewer name" required>
+
+            <button class="approve" type="submit">
+                Approve
+            </button>
+        </form>
+
+        <a class="edit-button edit"
+           href="{{ url_for('edit', draft_id=draft.id) }}">
+            Edit and Approve
+        </a>
+
+        <form action="{{ url_for('reject', draft_id=draft.id) }}"
+              method="POST">
+
+            <label>Reviewer Name</label>
+            <input type="text" name="reviewer"
+                   placeholder="Enter reviewer name" required>
+
+            <label>Rejection Reason</label>
+            <textarea name="reason"
+                      placeholder="Enter rejection reason"
+                      required></textarea>
+
+            <button class="reject" type="submit">
+                Reject
+            </button>
+
+        </form>
+
+    </div>
+
+    {% else %}
+
+        <h3>No pending drafts available.</h3>
+
+    {% endfor %}
+
+</body>
+</html>

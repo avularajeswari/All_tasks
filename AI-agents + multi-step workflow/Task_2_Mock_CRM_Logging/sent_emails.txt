@@ -1,0 +1,15 @@
+
+Prospect: P001
+Subject: Introduction
+Body: Hello, let's discuss our services.
+-----------------------------
+
+Prospect: P002
+Subject: Product Demo
+Body: Would you like a product demo?
+-----------------------------
+
+Prospect: P003
+Subject: Follow Up
+Body: Hello! Here is the revised follow-up message.
+-----------------------------
