@@ -1,0 +1,52 @@
+{"timestamp": "2026-12-17T06:22:41.019710+00:00", "run_id": "run_2026_001", "event": "research_run_started", "details": {"total_prospects": 10, "concurrency_limit": 3}}
+{"timestamp": "2026-12-17T06:22:41.025992+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Google"}}
+{"timestamp": "2026-12-17T06:22:41.028058+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Google"}}
+{"timestamp": "2026-12-17T06:22:41.030232+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Microsoft"}}
+{"timestamp": "2026-12-17T06:22:41.031865+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Microsoft"}}
+{"timestamp": "2026-12-17T06:22:41.034803+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Amazon"}}
+{"timestamp": "2026-12-17T06:22:41.036427+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Amazon"}}
+{"timestamp": "2026-12-17T06:22:42.055285+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Google"}}
+{"timestamp": "2026-12-17T06:22:42.158368+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Google", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.163389+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Google", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.166110+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Microsoft"}}
+{"timestamp": "2026-12-17T06:22:42.196240+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Microsoft", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.198470+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Microsoft", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.199938+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Amazon"}}
+{"timestamp": "2026-12-17T06:22:42.220225+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Amazon", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.221815+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Amazon", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:42.223340+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Apple"}}
+{"timestamp": "2026-12-17T06:22:42.225333+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Apple"}}
+{"timestamp": "2026-12-17T06:22:42.227781+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Meta"}}
+{"timestamp": "2026-12-17T06:22:42.229689+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Meta"}}
+{"timestamp": "2026-12-17T06:22:42.232121+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Netflix"}}
+{"timestamp": "2026-12-17T06:22:42.234400+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Netflix"}}
+{"timestamp": "2026-12-17T06:22:43.242945+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Apple"}}
+{"timestamp": "2026-12-17T06:22:43.352513+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Apple", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.354550+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Apple", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.356137+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Meta"}}
+{"timestamp": "2026-12-17T06:22:43.376308+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Meta", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.378153+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Meta", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.380240+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Netflix"}}
+{"timestamp": "2026-12-17T06:22:43.447896+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Netflix", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.449845+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Netflix", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:43.451783+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "Tesla"}}
+{"timestamp": "2026-12-17T06:22:43.454624+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "Tesla"}}
+{"timestamp": "2026-12-17T06:22:43.456244+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "NVIDIA"}}
+{"timestamp": "2026-12-17T06:22:43.469773+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "NVIDIA"}}
+{"timestamp": "2026-12-17T06:22:43.475789+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "OpenAI"}}
+{"timestamp": "2026-12-17T06:22:43.479478+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "OpenAI"}}
+{"timestamp": "2026-12-17T06:22:44.463415+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "Tesla"}}
+{"timestamp": "2026-12-17T06:22:44.515182+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "Tesla", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:44.517125+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "Tesla", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:44.518821+00:00", "run_id": "run_2026_001", "event": "prospect_started", "details": {"company": "NoResult Company"}}
+{"timestamp": "2026-12-17T06:22:44.520894+00:00", "run_id": "run_2026_001", "event": "search_started", "details": {"company": "NoResult Company"}}
+{"timestamp": "2026-12-17T06:22:44.524368+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "NVIDIA"}}
+{"timestamp": "2026-12-17T06:22:44.547077+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "NVIDIA", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:44.549150+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "NVIDIA", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:44.554592+00:00", "run_id": "run_2026_001", "event": "search_completed", "details": {"company": "OpenAI"}}
+{"timestamp": "2026-12-17T06:22:44.686833+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "OpenAI", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:44.688751+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "OpenAI", "status": "researched"}}
+{"timestamp": "2026-12-17T06:22:45.533655+00:00", "run_id": "run_2026_001", "event": "search_no_result", "details": {"company": "NoResult Company"}}
+{"timestamp": "2026-12-17T06:22:45.563442+00:00", "run_id": "run_2026_001", "event": "database_saved", "details": {"company": "NoResult Company", "status": "no research"}}
+{"timestamp": "2026-12-17T06:22:45.565548+00:00", "run_id": "run_2026_001", "event": "prospect_completed", "details": {"company": "NoResult Company", "status": "no research"}}
+{"timestamp": "2026-12-17T06:22:45.567131+00:00", "run_id": "run_2026_001", "event": "research_run_completed", "details": {"total": 10, "researched": 9, "no_research": 1}}
